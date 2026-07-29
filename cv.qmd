@@ -44,6 +44,10 @@ date: today
 
 <ol reversed>
 
+<li>Tetsuya Matsubayashi, Mizuki Nakagoshi, and Honami Izutsu. 2026. "Gendered Patterns of Political Knowledge in Japan." *Japanese Journal of Political Science*.</li>
+
+<li>Hanako Ohmura, Masahiro Zenkyo, Masaki Hata, and Tetsuya Matsubayashi. 2026. "From Olympic Gold to Government Approval?: Limited Evidence of Attribution Error from the 2024 Paris Games." *Japanese Journal of Political Science*.</li>
+
 <li>Tetsuya Matsubayashi and Sohei Shigemura. 2026. "Generational Replacement and Voter Turnout in Japan." Electoral Studies.</li>
 
 <li>Tyler Romualdi, Tyler Girard, Mathieu Turgeon, Yannick Dufresne, Takeshi Iida, and Tetsuya Matsubayashi. 2025. "The Multidimensional Structure of Risk: How Dread and Controllability Shape Attitudes toward Artificial Intelligence." *Journal of Risk Research* 1--15.</li>
@@ -123,6 +127,8 @@ date: today
 **Health**
 
 <ol reversed>
+
+<li>Shinsuke Tanaka and Tetsuya Matsubayashi. 2026. "Estimating the Potential Effects of Solar Geoengineering on Suicide in the United States." *Japanese Economic Review*.</li>
 
 <li>Shinsuke Tanaka and Tetsuya Matsubayashi. 2025. "The Light of Life: The Effects of Sunlight on Suicide." *Journal of Health Economics* 99: 102947.</li>
 
@@ -208,7 +214,7 @@ date: today
 
 <ol reversed>
 
-<li>Tetsuya Matsubayashi. 2026. "Dare ga Tohyo Surunoka (Who Votes in Japan?)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)*.</li>
+<li>Tetsuya Matsubayashi. 2025. "Dare ga Tohyo Shiteirunoka (Who Votes in Japan?)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 41(2): 45--60.</li>
 
 <li>Tetsuya Matsubayashi. 2025. "Partisanship and Turnout in the 2024 General Election." *Japan Decides 2024: The Japanese General Election*, eds by Kenneth M. McElwain, Robert J. Pekkanen, Daniel M. Smith.</li>
 
