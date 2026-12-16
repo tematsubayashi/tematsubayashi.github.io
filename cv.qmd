@@ -3,6 +3,8 @@ title: "CV"
 date: today
 ---
 
+[Download CV (PDF)](cv.pdf){.d-print-none}
+
 ### Contact
 
 -   Address: 1-31 Machikaneyama Toyonaka, Osaka, 560-0043 Japan
