@@ -7,7 +7,7 @@ website:
   title: "Tetsuya Matsubayashi"
   navbar:
     background: "#ffffff"
-    foreground: "#4a5560"
+    foreground: "#00344f"
     right:
       - href: index.qmd
         text: Home
