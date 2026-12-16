@@ -31,6 +31,9 @@ body-classes: home
 <a class="card-p" href="research.html#what-divides-citizens-in-a-changing-society"><span class="tag">Forthcoming</span><strong>Who Supports Sanseito, and How Stable Is That Support?</strong><span>Supporters of Japan's new right-wing party distrust established politics, but about 30 percent had left it within four months of the election.</span></a>
 <a class="card-p" href="research.html#what-divides-citizens-in-a-changing-society"><span class="tag">Working paper</span><strong>Automated driving systems versus immigrant drivers as a solution to labor shortage</strong><span>When drivers are scarce, do people prefer machines or immigrants? An experiment in Canada, the United States, and Japan.</span></a>
 <a class="card-p" href="research.html#who-votes-and-who-does-not"><span class="tag">Electoral Studies, 2026</span><strong>Generational Replacement and Voter Turnout in Japan</strong><span>About half of the fall in turnout since 1980 reflects newer generations replacing older ones.</span></a>
+<a class="card-p" href="research.html#what-divides-citizens-in-a-changing-society"><span class="tag">De Economist, 2026</span><strong>Do Shocks Divide or Unite? Evidence from the Netherlands</strong><span>Dutch election results since 1998 show growing polarization between cities and the countryside, and that the effect of a shock depends on its type.</span></a>
+<a class="card-p" href="research.html#how-can-we-study-politics-better-from-surveys-to-causal-inference"><span class="tag">Japanese Journal of Political Science, 2026</span><strong>Gendered Patterns of Political Knowledge in Japan</strong><span>Women answer fewer knowledge questions correctly than men, but the size of the gap depends strongly on how knowledge is measured.</span></a>
+<a class="card-p" href="research.html#how-can-policy-prevent-suicide-and-protect-health"><span class="tag">Japanese Economic Review, 2026</span><strong>Clouding the Mind? Assessing the Suicide Impacts of Solar Radiation Management in the United States</strong><span>Dimming sunlight is one proposal for slowing climate change. What would it mean for suicide?</span></a>
 </div>
 <div class="head"><h2>71 peer-reviewed articles, five questions</h2><a href="research.html">See all work</a></div>
 <p>I use large-scale data, experiments, and causal inference to produce evidence that can inform policy. I also write books and chapters for students and general readers. Choose a question to see the work behind it.</p>
@@ -50,18 +53,15 @@ body-classes: home
 <p>If you are curious about how society works and want to use data to address social problems, I would be glad to hear from you. Please contact me by email.</p>
 <p lang="ja">社会の仕組みや人々の行動に関心があり、データを使って社会課題に取り組みたい方を歓迎します。お気軽にメールをください。</p>
 </div></div>
-<div class="tiles">
-<a class="tile" href="https://www.osipp.osaka-u.ac.jp/en/admissions/masters-program/"><span class="t">Master's program<small>Admissions at OSIPP</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
-<a class="tile" href="https://www.osipp.osaka-u.ac.jp/en/admissions/doctoral-program/"><span class="t">Doctoral program<small>Admissions at OSIPP</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
-</div>
-</div></section>
-
-<section class="band" id="students"><div class="inner">
-<h2>Students</h2>
+<h3 class="sub" id="students">Students</h3>
 <!-- To add a student, copy one <li> -->
 <ul class="people">
 <li><div><strong>Tomoharu Takeuchi</strong><span>Master's student (M1)</span></div><p>Political behavior (<span lang="ko">정치행태</span>)<br>Contemporary Korean politics (<span lang="ko">한국정치</span>)</p></li>
 </ul>
+<div class="tiles">
+<a class="tile" href="https://www.osipp.osaka-u.ac.jp/en/admissions/masters-program/"><span class="t">Master's program<small>Admissions at OSIPP</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
+<a class="tile" href="https://www.osipp.osaka-u.ac.jp/en/admissions/doctoral-program/"><span class="t">Doctoral program<small>Admissions at OSIPP</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
+</div>
 </div></section>
 
 <section class="band" id="seminars"><div class="inner">
@@ -72,17 +72,6 @@ body-classes: home
 <div><h3><a href="https://sites.google.com/view/jinsha-tokei-workshop/%E3%83%9B%E3%83%BC%E3%83%A0" lang="ja">阪大人社系統計実践ワークショップ</a></h3>
 <p>A workshop where faculty and graduate students in the humanities and social sciences at the University of Osaka share research that uses statistics and data analysis.</p></div>
 </div>
-</div></section>
-
-<section class="band" id="news"><div class="inner">
-<h2>News</h2>
-<ul class="rows">
-<li><time>2026.11</time><span><a href="https://doi.org/10.1007/s10645-026-09482-0">Do Shocks Divide or Unite? Evidence from the Netherlands</a><small>New paper in <em>De Economist</em></small></span></li>
-<li><time>2026.09</time><span><a href="https://doi.org/10.1017/s1468109926100401">Gendered Patterns of Political Knowledge in Japan</a><small>New paper in <em>Japanese Journal of Political Science</em></small></span></li>
-<li><time>2026.08</time><span><a href="https://doi.org/10.1007/s42973-026-00273-5">Clouding the Mind? Assessing the Suicide Impacts of Solar Radiation Management in the United States</a><small>New paper in <em>Japanese Economic Review</em></small></span></li>
-<li><time>2026.06</time><span><a href="https://doi.org/10.1017/s1468109926100280">From Olympic Gold to Government Approval?: Limited Evidence of Attribution Error from the 2024 Paris Games</a><small>New paper in <em>Japanese Journal of Political Science</em></small></span></li>
-<li><time>2026.05</time><span><a href="https://www.chuko.co.jp/shinsho/2026/05/102908.html" lang="ja">入門 現代政治学</a><small>New book: an introduction to political science (in Japanese, Chuko Shinsho)</small></span></li>
-</ul>
 </div></section>
 
 <script src="paper-chart.js"></script>

@@ -33,6 +33,9 @@ body-classes: home
 <a class="card-p" href="research.html#what-divides-citizens-in-a-changing-society"><span class="tag">『選挙研究』掲載予定</span><strong>参政党支持の分析：誰が支持し、どのくらい安定的か</strong><span>参政党の支持者は既成政治への不信が強い一方、参院選後の追跡調査では約3割が支持を離れていました。</span></a>
 <a class="card-p" href="research.html#what-divides-citizens-in-a-changing-society"><span class="tag">ワーキングペーパー</span><strong>運転手不足の解決策は自動運転か、移民の運転手か</strong><span>運転手が足りないとき、人々は機械と移民のどちらを選ぶのか。カナダ、アメリカ、日本で実験を行いました。</span></a>
 <a class="card-p" href="research.html#who-votes-and-who-does-not"><span class="tag"><span lang="en">Electoral Studies</span>、2026年</span><strong>世代交代と日本の投票率</strong><span>1980年以降の投票率低下の約半分は、上の世代が新しい世代に入れ替わったことで説明できます。</span></a>
+<a class="card-p" href="research.html#what-divides-citizens-in-a-changing-society"><span class="tag"><span lang="en">De Economist</span>、2026年</span><strong>ショックは社会を分断するのか、結束させるのか</strong><span>1998年以降のオランダの選挙結果を分析し、都市と地方の分極化が進んだこと、ショックの影響はその種類によって異なることを示しました。</span></a>
+<a class="card-p" href="research.html#how-can-we-study-politics-better-from-surveys-to-causal-inference"><span class="tag"><span lang="en">Japanese Journal of Political Science</span>、2026年</span><strong>日本における政治知識の男女差</strong><span>政治知識を問う質問の正答率は女性のほうが低いものの、差の大きさは知識の測り方に強く左右されます。</span></a>
+<a class="card-p" href="research.html#how-can-policy-prevent-suicide-and-protect-health"><span class="tag"><span lang="en">Japanese Economic Review</span>、2026年</span><strong>太陽光を弱める気候変動対策と自殺</strong><span>日射を減らして温暖化を抑える案があります。実行した場合、自殺にどう影響するのかをアメリカについて検討しました。</span></a>
 </div>
 <div class="head"><h2>5つの問いと、71本の査読論文</h2><a href="research.html">研究業績の一覧（英語）</a></div>
 <p>大規模データ、実験、因果推論を用いて、政策に役立つエビデンスを示すことを目指しています。問いを選ぶと、関連する研究の一覧に移ります。</p>
@@ -61,18 +64,15 @@ body-classes: home
 <p>ゼミでは、研究が示すエビデンスを自分で評価する力と、自分でエビデンスを作る力を身につけます。政治学を土台に、経済学や公衆衛生学の知見も取り入れます。</p>
 <p>計量分析や因果推論を用いた政治学・公衆衛生学の研究に関心のある方は、博士前期課程・後期課程への入学をぜひ考えてください。社会の仕組みに関心があり、データを使って社会課題に取り組みたい方を歓迎します。お気軽にメールをください。</p>
 </div></div>
-<div class="tiles">
-<a class="tile" href="https://www.osipp.osaka-u.ac.jp/ja/admissions/masters-program/"><span class="t">博士前期課程（修士）<small>OSIPPの入試情報</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
-<a class="tile" href="https://www.osipp.osaka-u.ac.jp/ja/admissions/doctoral-program/"><span class="t">博士後期課程<small>OSIPPの入試情報</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
-</div>
-</div></section>
-
-<section class="band" id="students"><div class="inner">
-<h2>学生</h2>
+<h3 class="sub" id="students">学生</h3>
 <!-- To add a student, copy one <li> -->
 <ul class="people">
 <li><div><strong>Tomoharu Takeuchi</strong><span>博士前期課程1年（M1）</span></div><p>政治行動論（<span lang="en">Political Behavior</span>, <span lang="ko">정치행태</span>）<br>現代韓国政治（<span lang="en">Contemporary Korean Politics</span>, <span lang="ko">한국정치</span>）</p></li>
 </ul>
+<div class="tiles">
+<a class="tile" href="https://www.osipp.osaka-u.ac.jp/ja/admissions/masters-program/"><span class="t">博士前期課程（修士）<small>OSIPPの入試情報</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
+<a class="tile" href="https://www.osipp.osaka-u.ac.jp/ja/admissions/doctoral-program/"><span class="t">博士後期課程<small>OSIPPの入試情報</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
+</div>
 </div></section>
 
 <section class="band" id="seminars"><div class="inner">
@@ -83,17 +83,6 @@ body-classes: home
 <div><h3><a href="https://sites.google.com/view/jinsha-tokei-workshop/%E3%83%9B%E3%83%BC%E3%83%A0">阪大人社系統計実践ワークショップ</a></h3>
 <p>大阪大学の人文・社会科学系の教員と大学院生が、統計やデータ分析を使った研究を共有する場です。</p></div>
 </div>
-</div></section>
-
-<section class="band" id="news"><div class="inner">
-<h2>ニュース</h2>
-<ul class="rows">
-<li><time>2026.11</time><span><a href="https://doi.org/10.1007/s10645-026-09482-0" lang="en">Do Shocks Divide or Unite? Evidence from the Netherlands</a><small>論文掲載：<em>De Economist</em></small></span></li>
-<li><time>2026.09</time><span><a href="https://doi.org/10.1017/s1468109926100401" lang="en">Gendered Patterns of Political Knowledge in Japan</a><small>論文掲載：<em>Japanese Journal of Political Science</em></small></span></li>
-<li><time>2026.08</time><span><a href="https://doi.org/10.1007/s42973-026-00273-5" lang="en">Clouding the Mind? Assessing the Suicide Impacts of Solar Radiation Management in the United States</a><small>論文掲載：<em>Japanese Economic Review</em></small></span></li>
-<li><time>2026.06</time><span><a href="https://doi.org/10.1017/s1468109926100280" lang="en">From Olympic Gold to Government Approval?: Limited Evidence of Attribution Error from the 2024 Paris Games</a><small>論文掲載：<em>Japanese Journal of Political Science</em></small></span></li>
-<li><time>2026.05</time><span><a href="https://www.chuko.co.jp/shinsho/2026/05/102908.html">『入門 現代政治学：選挙から政治家・政党、メディアまで』</a><small>新刊：中公新書</small></span></li>
-</ul>
 </div></section>
 
 <script src="paper-chart.js"></script>
