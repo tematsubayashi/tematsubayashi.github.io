@@ -278,6 +278,5 @@ I also write introductions to political science for students and general readers
 
 - **Tetsuya Matsubayashi**. 2026. *Nyumon Gendaiseijigaku (Introduction to Political Science).* Tokyo: Chuo Koron Shinsha.
 - Takeshi Iida, **Tetsuya Matsubayashi**, and Hanako Ohmura. 2025. *Seiji Kodoron (Shinpan) (Political Behavior, New Edition)*. Tokyo: Yuhikaku.
-- Takeshi Iida, **Tetsuya Matsubayashi**, and Hanako Ohmura. 2015. *Seiji Kodoron (Political Behavior).* Tokyo: Yuhikaku.
 
 See my [CV](cv.qmd) for a full list.
