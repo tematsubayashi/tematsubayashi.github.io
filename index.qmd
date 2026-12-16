@@ -101,6 +101,8 @@ body-classes: home
     [1, 2025, "article", "Dare ga Tohyo Shiteirunoka (Who Votes in Japan?)"],
     [1, 2025, "chapter", "Partisanship and Turnout in the 2024 General Election"],
     [1, 2026, "", "Generational Replacement and Voter Turnout in Japan"],
+    [1, 2026, "in progress", "Does the Changing Accessibility of Early and Election-day Voting Affect Voter Turnout?"],
+    [1, 2026, "in progress", "選挙権年齢引き下げと若者の投票率 (Lowering the Voting Age and Youth Turnout)"],
     [2, 2009, "", "The Implications of Class, Race and Ethnicity for Political Networks"],
     [2, 2011, "", "Political Knowledge and the Use of Candidate Race as a Voting Cue"],
     [2, 2012, "", "Racial Diversity and Public Policy in the States"],
