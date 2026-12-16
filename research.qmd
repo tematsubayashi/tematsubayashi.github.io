@@ -10,7 +10,7 @@ I study whose voices are heard in democracy, whose are not, and what that means 
 <nav class="chips" aria-label="Research questions">
 <a href="#who-votes-and-who-does-not" style="--c:#00857a"><i>01</i>Who votes?</a>
 <a href="#what-divides-citizens-in-a-changing-society" style="--c:#a83a5b"><i>02</i>What divides citizens?</a>
-<a href="#how-can-we-measure-public-opinion-better" style="--c:#b25a14"><i>03</i>How do we measure opinion?</a>
+<a href="#how-can-we-study-politics-better-from-surveys-to-causal-inference" style="--c:#b25a14"><i>03</i>How can we study politics better?</a>
 <a href="#whose-interests-do-politicians-represent" style="--c:#5b4b9a"><i>04</i>Whom do politicians represent?</a>
 <a href="#how-can-policy-prevent-suicide-and-protect-health" style="--c:#1f5fa8"><i>05</i>What prevents suicide and protects health?</a>
 </nav>
@@ -125,9 +125,9 @@ When a country is hit by a sudden shock, do its cities and countryside pull apar
 
 </details>
 
-## 3. How can we measure public opinion better?
+## 3. How can we study politics better, from surveys to causal inference?
 
-Much of what we know about politics comes from surveys, but the answers depend on who responds and how we ask. I study survey modes, nonresponse, and question design.
+What we know about politics depends on how we study it. I work on survey methods, including survey modes, nonresponse, and question design, and on how to draw causal conclusions from data.
 
 ::: {.paper}
 [Work in progress]{.badge-paper}
@@ -157,12 +157,15 @@ Do women really know less about politics than men? Much depends on how surveys a
 
 </details>
 <details class="papers">
-<summary>Books, chapters, and other papers (4)</summary>
+<summary>Books, chapters, and other papers (7)</summary>
 
 - Masataka Harada, **Tetsuya Matsubayashi**, and Ikuma Ogura. 2026. "Correcting Nonresponse and Social Desirability Bias in Online Surveys." Work in progress, presented at the Japanese Association of Electoral Studies.
+- **Tetsuya Matsubayashi**. 2024. "Senkyo Kenkyu to Jyukaiki Bunseki (Regression Analysis in Electoral Studies)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 40(1): 47--61.
+- **Tetsuya Matsubayashi**. 2021. *Seijigaku to Ingasuiron (Political Science and Causal Inference)*. Tokyo: Iwanami Shoten.
 - **Tetsuya Matsubayashi**. 2016. "Survey Modes and Data Quality." *Electoral Survey Methodology*, eds. by Masaru Kohno and Yoshitaka Nishizawa. New York: Routledge, 13--38.
 - **Tetsuya Matsubayashi**. 2016. "No-opinion Options and Survey Responses." *Electoral Survey Methodology*, eds. by Masaru Kohno and Yoshitaka Nishizawa. New York: Routledge, 39--56.
 - **Tetsuya Matsubayashi** and Yoshitaka Nishizawa. 2012. "Estimating the Causal Effect of Survey Modes." *G-COE GLOPE II Working Paper Series* No.55.
+- Takeshi Iida and **Tetsuya Matsubayashi**. 2011. "Senkyo Kenkyu niokeru Inga Suiron no Kenkyu Doukou (A Review on Causal Inferences in Electoral Studies)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 27 (1): 101--119.
 
 </details>
 
@@ -269,15 +272,12 @@ How does the natural environment affect mental health? Using county-level data f
 
 </details>
 
-## Textbooks and research methods
+## Textbooks
 
-I also write for students and general readers, and on how to draw causal conclusions from data.
+I also write introductions to political science for students and general readers.
 
 - **Tetsuya Matsubayashi**. 2026. *Nyumon Gendaiseijigaku (Introduction to Political Science).* Tokyo: Chuo Koron Shinsha.
 - Takeshi Iida, **Tetsuya Matsubayashi**, and Hanako Ohmura. 2025. *Seiji Kodoron (Shinpan) (Political Behavior, New Edition)*. Tokyo: Yuhikaku.
-- **Tetsuya Matsubayashi**. 2024. "Senkyo Kenkyu to Jyukaiki Bunseki (Regression Analysis in Electoral Studies)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 40(1): 47--61.
-- **Tetsuya Matsubayashi**. 2021. *Seijigaku to Ingasuiron (Political Science and Causal Inference)*. Tokyo: Iwanami Shoten.
 - Takeshi Iida, **Tetsuya Matsubayashi**, and Hanako Ohmura. 2015. *Seiji Kodoron (Political Behavior).* Tokyo: Yuhikaku.
-- Takeshi Iida and **Tetsuya Matsubayashi**. 2011. "Senkyo Kenkyu niokeru Inga Suiron no Kenkyu Doukou (A Review on Causal Inferences in Electoral Studies)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 27 (1): 101--119.
 
 See my [CV](cv.qmd) for a full list.
