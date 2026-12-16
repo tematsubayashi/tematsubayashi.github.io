@@ -34,7 +34,7 @@ date: today
 -   2019 JSPS (Japan Society for the Promotion of Science) Prize.
 -   2017 The Best Paper Award for "Tohyo Kankyo to Tohyo Ritsu (Polling Stations and Voter Turnout)," Japanese Association of Electoral Studies.
 -   2013 Nikkei Keizai Bunka Tosho Sho (The Nikkei Award for Books on Economy) for *Jisatu no nai Shakai he*.
--   2012 The Best Paper Award for "Shichoson Gikai ni okeru Josei no Sannyu (Female Candidates and Municipal Elections in Japan)," Japanese Association of Electoral Studies.
+-   2013 The Best Paper Award for "Shichoson Gikai ni okeru Josei no Sannyu (Female Candidates and Municipal Elections in Japan)," Japanese Association of Electoral Studies.
 -   2005 Warren E. Miller Award to attend the 2005 ICPSR Summer Program.
 -   2005 The Pi Sigma Alpha Award for the best paper presented at the 2004 Annual Meeting of the Southwestern Political Science Association for "Size of Democracy and Support for the Political System."
 
@@ -44,21 +44,23 @@ date: today
 
 <ol reversed>
 
+<li>Yannick van Etten, Jan R. Magnus, and Tetsuya Matsubayashi. 2026. "Do Shocks Divide or Unite? Evidence from the Netherlands." *De Economist*.</li>
+
 <li>Tetsuya Matsubayashi, Mizuki Nakagoshi, and Honami Izutsu. 2026. "Gendered Patterns of Political Knowledge in Japan." *Japanese Journal of Political Science*.</li>
 
 <li>Hanako Ohmura, Masahiro Zenkyo, Masaki Hata, and Tetsuya Matsubayashi. 2026. "From Olympic Gold to Government Approval?: Limited Evidence of Attribution Error from the 2024 Paris Games." *Japanese Journal of Political Science*.</li>
 
-<li>Tetsuya Matsubayashi and Sohei Shigemura. 2026. "Generational Replacement and Voter Turnout in Japan." Electoral Studies.</li>
+<li>Tetsuya Matsubayashi and Sohei Shigemura. 2026. "Generational Replacement and Voter Turnout in Japan." *Electoral Studies* 101: 103086.</li>
 
 <li>Tyler Romualdi, Tyler Girard, Mathieu Turgeon, Yannick Dufresne, Takeshi Iida, and Tetsuya Matsubayashi. 2025. "The Multidimensional Structure of Risk: How Dread and Controllability Shape Attitudes toward Artificial Intelligence." *Journal of Risk Research* 1--15.</li>
 
-<li>Asahi Senma and Tetsuya Matsubayashi. 2024. "Senkyo no Hindo to Tohyoritsu (The Frequency of Elections and Voter Turnout)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)*</li>
+<li>Masataka Harada and Tetsuya Matsubayashi. 2024. "Intergovernmental Transfers as Magnets for Low-Income People." *Applied Economics Letters* 31(6): 513--517.</li>
 
-<li>Tetsuya Matsubayashi. 2024. "Jyakunenso wo Taisho toshita Firudojikken ni yoru Tohyokeihatsu no Kokakensho (Examining the effect of a Get-Out-The-Vote campaign on youth turnout by a field experiment)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)*</li>
+<li>Asahi Senma and Tetsuya Matsubayashi. 2023. "Senkyo no Hindo to Tohyoritsu (The Frequency of Elections and Voter Turnout)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 39(2): 157--170.</li>
 
-<li>Tetsuya Matsubayashi. 2023. "Senkyo Seido Kaikaku to Chiho Toshino Tohyouritusa no Shukusho (Consequences of Electoral Reform for Rural-Urban Differences in Voter Turnout)." *Nenpo Seijigaku (Annuals of Japanese Political Science Association)*</li>
+<li>Tetsuya Matsubayashi. 2023. "Jyakunenso wo Taisho toshita Firudojikken ni yoru Tohyokeihatsu no Kokakensho (Examining the effect of a Get-Out-The-Vote campaign on youth turnout by a field experiment)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 39(1).</li>
 
-<li>Masataka Harada and Tetsuya Matsubayashi. 2023. "Intergovernmental Transfers as Magnets for Low-Income People." *Applied Economics Letters*.</li>
+<li>Tetsuya Matsubayashi. 2023. "Senkyo Seido Kaikaku to Chiho Toshino Tohyouritusa no Shukusho (Consequences of Electoral Reform for Rural-Urban Differences in Voter Turnout)." *Nenpo Seijigaku (Annuals of Japanese Political Science Association)* I: 273--296.</li>
 
 <li>Shuhei Kitamura and Tetsuya Matsubayashi. 2023. "Now or Later?: The Inter-temporal Decision-Making of Electoral Participation." *Political Behavior* 45(4): 1683--1709.</li>
 
@@ -128,7 +130,7 @@ date: today
 
 <ol reversed>
 
-<li>Shinsuke Tanaka and Tetsuya Matsubayashi. 2026. "Estimating the Potential Effects of Solar Geoengineering on Suicide in the United States." *Japanese Economic Review*.</li>
+<li>Shinsuke Tanaka and Tetsuya Matsubayashi. 2026. "Clouding the Mind? Assessing the Suicide Impacts of Solar Radiation Management in the United States." *Japanese Economic Review*.</li>
 
 <li>Shinsuke Tanaka and Tetsuya Matsubayashi. 2025. "The Light of Life: The Effects of Sunlight on Suicide." *Journal of Health Economics* 99: 102947.</li>
 
@@ -194,7 +196,7 @@ date: today
 
 <ol reversed>
 
-<li>Tetsuya Matsubayashi. *Nyumon Gendaiseijigaku (Introduction to Political Science).* Tokyo: Chuo Koran Shinsha.</li>
+<li>Tetsuya Matsubayashi. 2026. *Nyumon Gendaiseijigaku (Introduction to Political Science).* Tokyo: Chuo Koron Shinsha.</li>
 
 <li>Takeshi Iida, Tetsuya Matsubayashi, and Hanako Ohmura. 2025. *Seiji Kodoron (Shinpan) (Political Behavior, New Edition)*. Tokyo: Yuhikaku.</li>
 
@@ -206,7 +208,7 @@ date: today
 
 <li>Takeshi Iida, Tetsuya Matsubayashi, and Hanako Ohmura. 2015. *Seiji Kodoron (Political Behavior).* Tokyo: Yuhikaku.</li>
 
-<li>Yasuyuki Sawada, Michiko Ueda, and Tetsuya Matsubayashi. 2013. *Jisatu no nai Shakai wo Mezashite.* Tokyo: Yuhikaku.</li>
+<li>Yasuyuki Sawada, Michiko Ueda, and Tetsuya Matsubayashi. 2013. *Jisatu no nai Shakai he.* Tokyo: Yuhikaku.</li>
 
 </ol>
 
@@ -216,9 +218,9 @@ date: today
 
 <li>Tetsuya Matsubayashi. 2025. "Dare ga Tohyo Shiteirunoka (Who Votes in Japan?)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 41(2): 45--60.</li>
 
-<li>Tetsuya Matsubayashi. 2025. "Partisanship and Turnout in the 2024 General Election." *Japan Decides 2024: The Japanese General Election*, eds by Kenneth M. McElwain, Robert J. Pekkanen, Daniel M. Smith.</li>
+<li>Tetsuya Matsubayashi. 2025. "Partisanship and Turnout in the 2024 General Election." *Japan Decides 2024: The Japanese General Election*, eds by Kenneth M. McElwain, Robert J. Pekkanen, Daniel M. Smith. Palgrave Macmillan, 199--218.</li>
 
-<li>Tetsuya Matsubayashi. 2024. "Senkyo Kenkyu to Jyukaiki Bunseki (Regression Analysis in Electoral Studies)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)*.</li>
+<li>Tetsuya Matsubayashi. 2024. "Senkyo Kenkyu to Jyukaiki Bunseki (Regression Analysis in Electoral Studies)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 40(1): 47--61.</li>
 
 <li>Miki Kohara, Tetsuya Matsubayashi, and Shinya Kajitani. 2024. "Jyugyoin no Kenkojotai to Rodoiyoku: Chushokigyo ni okeru Kenkokeiei no Igi (Employee Health and Work Motivation: The Significance of Health Management in SMEs)." *Nihon Rodo Kenkyu Zasshi (The Japanese Journal of Labour Studies)* (762).</li>
 
