@@ -51,7 +51,7 @@ Japan lowered its voting age from 20 to 18. Does gaining the vote earlier change
 :::
 
 <details class="papers">
-<summary>14 peer-reviewed articles</summary>
+<summary>Peer-reviewed articles</summary>
 
 - **Tetsuya Matsubayashi** and Sohei Shigemura. 2026. "[Generational Replacement and Voter Turnout in Japan](https://doi.org/10.1016/j.electstud.2026.103086)." *Electoral Studies* 101: 103086.
 - Asahi Senma and **Tetsuya Matsubayashi**. 2023. "Senkyo no Hindo to Tohyoritsu (The Frequency of Elections and Voter Turnout)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 39(2): 157--170.
@@ -123,7 +123,7 @@ When a country is hit by a sudden shock, do its cities and countryside pull apar
 :::
 
 <details class="papers">
-<summary>12 peer-reviewed articles</summary>
+<summary>Peer-reviewed articles</summary>
 
 - **Tetsuya Matsubayashi**, Hazumu Ono, Masahiro Zenkyo, and Kohei Nishi. 2026. "Sanseito Shiji no Bunseki: Dare ga Shiji shi, Donokurai Anteiteki ka (Who Supports Sanseito, and How Stable Is That Support?)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 42(2), forthcoming.
 - Yannick van Etten, Jan R. Magnus, and **Tetsuya Matsubayashi**. 2026. "[Do Shocks Divide or Unite? Evidence from the Netherlands](https://doi.org/10.1007/s10645-026-09482-0)." *De Economist*.
@@ -172,7 +172,7 @@ Do women really know less about politics than men? Much depends on how surveys a
 :::
 
 <details class="papers">
-<summary>2 peer-reviewed articles</summary>
+<summary>Peer-reviewed articles</summary>
 
 - **Tetsuya Matsubayashi**, Mizuki Nakagoshi, and Honami Izutsu. 2026. "[Gendered Patterns of Political Knowledge in Japan](https://doi.org/10.1017/s1468109926100401)." *Japanese Journal of Political Science*.
 - **Tetsuya Matsubayashi**. 2015. "Yoron Chosa no Kaitouritsu to Touhyoritsu no Suitei Gosa (Survey Response Rates and Estimation Errors in the Rates of Voter Turnout)." *Rebaiasan (Leviathan)* 57: 96--117.
@@ -206,7 +206,7 @@ Research on representation usually asks how citizens' views affect which politic
 :::
 
 <details class="papers">
-<summary>12 peer-reviewed articles</summary>
+<summary>Peer-reviewed articles</summary>
 
 - Masataka Harada and **Tetsuya Matsubayashi**. 2024. "[Intergovernmental Transfers as Magnets for Low-Income People](https://doi.org/10.1080/13504851.2022.2139801)." *Applied Economics Letters* 31(6): 513--517.
 - Yasushi Asako and **Tetsuya Matsubayashi**. 2016. "[Business Cycle and the Entry of Third-party Candidates in the US State-level Elections](https://doi.org/10.15545/3.43)." *Japanese Political Science Review* 3: 43--65.
@@ -244,7 +244,7 @@ How does the natural environment affect mental health? Using county-level data f
 :::
 
 <details class="papers">
-<summary>31 peer-reviewed articles</summary>
+<summary>Peer-reviewed articles</summary>
 
 **Suicide and its prevention**
 
