@@ -46,6 +46,8 @@ date: today
 
 <ol reversed>
 
+<li>Tetsuya Matsubayashi, Hazumu Ono, Masahiro Zenkyo, and Kohei Nishi. 2026. "Sanseito Shiji no Bunseki: Dare ga Shiji shi, Donokurai Anteiteki ka (Who Supports Sanseito, and How Stable Is That Support?)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 42(2), forthcoming.</li>
+
 <li>Yannick van Etten, Jan R. Magnus, and Tetsuya Matsubayashi. 2026. "Do Shocks Divide or Unite? Evidence from the Netherlands." *De Economist*.</li>
 
 <li>Tetsuya Matsubayashi, Mizuki Nakagoshi, and Honami Izutsu. 2026. "Gendered Patterns of Political Knowledge in Japan." *Japanese Journal of Political Science*.</li>
