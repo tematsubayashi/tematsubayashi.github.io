@@ -37,7 +37,7 @@ body-classes: home
 <a class="card-p" href="research.html#how-can-we-study-politics-better-from-surveys-to-causal-inference"><span class="tag"><span lang="en">Japanese Journal of Political Science</span>、2026年</span><strong>日本における政治知識の男女差</strong><span>政治知識を問う質問の正答率は女性のほうが低いものの、差の大きさは知識の測り方に強く左右されます。</span></a>
 <a class="card-p" href="research.html#how-can-policy-prevent-suicide-and-protect-health"><span class="tag"><span lang="en">Japanese Economic Review</span>、2026年</span><strong>太陽光を弱める気候変動対策と自殺</strong><span>日射を減らして温暖化を抑える案があります。実行した場合、自殺にどう影響するのかをアメリカについて検討しました。</span></a>
 </div>
-<div class="head"><h2>5つの問いと、71本の査読論文</h2><a href="research.html">研究業績の一覧（英語）</a></div>
+<div class="head"><h2>5つの問い</h2><a href="research.html">研究業績の一覧（英語）</a></div>
 <p>大規模データ、実験、因果推論を用いて、政策に役立つエビデンスを示すことを目指しています。問いを選ぶと、関連する研究の一覧に移ります。</p>
 <div id="paper-chart"></div>
 <p class="key"><span class="dot"></span> 査読論文 <span class="dot open"></span> 著書、分担執筆、その他の論文。点にカーソルを合わせると題名が出ます。</p>
