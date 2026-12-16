@@ -25,7 +25,7 @@ details.papers li { margin-bottom: .6rem; }
 .chips { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: 1.2rem 0 2rem; }
 .chips a { display: flex; align-items: center; gap: .9rem; background: var(--pale); border-radius: 6px; padding: .6rem 1rem; color: var(--ink) !important; text-decoration: none; }
 .chips a:hover { background: #dfeaee; }
-.chips i { font-style: normal; font-size: .9rem; }
+.chips i { font-style: normal; font-weight: 700; color: var(--c); }
 .chips b { margin-left: auto; color: var(--soft); font-weight: 400; }
 
 /* Home page */
@@ -60,7 +60,7 @@ body.home #title-block-header { display: none; }
 .head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0 1.5rem; margin-top: 3.6rem; }
 .head h2 { margin-bottom: .8rem; }
 .band .key { color: var(--soft); margin: .6rem 0 0; }
-.key .dot { display: inline-block; width: .75rem; height: .75rem; border-radius: 50%; background: var(--teal); border: 1.5px solid var(--teal); margin: 0 .2rem 0 .8rem; }
+.key .dot { display: inline-block; width: .75rem; height: .75rem; border-radius: 50%; background: var(--soft); border: 1.5px solid var(--soft); margin: 0 .2rem 0 .8rem; }
 .key .dot:first-child { margin-left: 0; }
 .key .dot.open { background: #fff; }
 #paper-chart a { text-decoration: none; }
