@@ -56,7 +56,7 @@ body-classes: home
 <h3 class="sub" id="students">Students</h3>
 <!-- To add a student, copy one <li> -->
 <ul class="people">
-<li><div><strong>Tomoharu Takeuchi</strong><span>Master's student (M1)</span></div><p>Political behavior (<span lang="ko">정치행태</span>)<br>Contemporary Korean politics (<span lang="ko">한국정치</span>)</p></li>
+<li><div><strong>Tomoharu Takeuchi</strong></div><p>Political behavior (<span lang="ko">정치행태</span>)<br>Contemporary Korean politics (<span lang="ko">한국정치</span>)</p></li>
 </ul>
 <div class="tiles">
 <a class="tile" href="https://www.osipp.osaka-u.ac.jp/en/admissions/masters-program/"><span class="t">Master's program<small>Admissions at OSIPP</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
