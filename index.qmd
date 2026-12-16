@@ -49,9 +49,9 @@ body-classes: home
 <p class="ja" lang="ja">問いを立て、データで確かめる。</p>
 </div>
 <div>
-<p>In my seminar, you will learn to judge the evidence in published research and to produce evidence of your own. We start from political science and draw on economics and public health.</p>
-<p>If you are curious about how society works and want to use data to address social problems, I would be glad to hear from you. Please contact me by email.</p>
-<p lang="ja">社会の仕組みや人々の行動に関心があり、データを使って社会課題に取り組みたい方を歓迎します。お気軽にメールをください。</p>
+<p>In my seminar, you will learn to judge the evidence in published research and to produce evidence of your own. We work on questions in political science, using quantitative analysis and causal inference.</p>
+<p>If you are curious about how politics works and want to study it with data, I would be glad to hear from you. Please contact me by email.</p>
+<p lang="ja">政治の仕組みや人々の政治行動に関心があり、データを使って研究したい方を歓迎します。お気軽にメールをください。</p>
 </div></div>
 <h3 class="sub" id="students">Students</h3>
 <!-- To add a student, copy one <li> -->
