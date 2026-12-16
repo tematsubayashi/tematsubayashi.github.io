@@ -80,10 +80,19 @@ body.home #title-block-header { display: none; }
 .tile:hover .arw svg { transform: translateX(3px); }
 .sem { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
 .band .sem h3 { font-size: 1.25rem; font-weight: 700; margin: 0 0 .5rem; }
-#news { background: var(--pale); }
+#news, #students, #books { background: var(--pale); }
 .rows { list-style: none; padding: 0; margin: 0; }
 .rows li { display: grid; grid-template-columns: 5.5rem 1fr; border-top: 1px solid var(--line); padding: .7rem 0; }
+.rows small { display: block; font-size: 1rem; color: var(--soft); }
+.people { list-style: none; padding: 0; margin: 0; }
+.people li { display: grid; grid-template-columns: 1fr 2fr; gap: .4rem 2rem; border-top: 1px solid var(--line); padding: 1rem 0; }
+.people strong { display: block; font-size: 1.2rem; }
+.people div span { color: var(--soft); }
+.people p { margin: 0; }
+:lang(ja) .hero h1 span { font-size: 1.3rem; }
+:lang(ja) .tagline { word-break: keep-all; }
 @media (max-width: 900px) {
+  .people li { grid-template-columns: 1fr; }
   .cards, .chips, .study-grid, .tiles, .sem { grid-template-columns: 1fr; }
   .study-grid { gap: .6rem; }
   .sem { gap: 1.6rem; }

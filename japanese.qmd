@@ -1,25 +1,100 @@
 ---
 title: "日本語ホーム"
+pagetitle: "松林 哲也"
+lang: ja
+page-layout: full
+toc: false
+anchor-sections: false
+body-classes: home
 ---
 
+```{=html}
+<section class="band hero"><div class="inner">
+<svg class="hemi" viewBox="0 0 1040 540" aria-hidden="true"><defs><linearGradient id="hg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1040" y2="540"><stop offset="0" stop-color="#9fdcd9"/><stop offset="1" stop-color="#c4e3a8"/></linearGradient></defs><g fill="url(#hg)" stroke="url(#hg)" stroke-width="2"><circle cx="330" cy="520" r="11" class="o"/><circle cx="334" cy="483" r="11"/><circle cx="344" cy="447" r="11" class="o"/><circle cx="362" cy="414" r="11"/><circle cx="386" cy="386" r="11"/><circle cx="414" cy="362" r="11"/><circle cx="447" cy="344" r="11"/><circle cx="483" cy="334" r="11"/><circle cx="520" cy="330" r="11"/><circle cx="557" cy="334" r="11" class="o"/><circle cx="593" cy="344" r="11"/><circle cx="626" cy="362" r="11" class="o"/><circle cx="654" cy="386" r="11"/><circle cx="678" cy="414" r="11" class="o"/><circle cx="696" cy="447" r="11"/><circle cx="706" cy="483" r="11"/><circle cx="710" cy="520" r="11"/><circle cx="292" cy="520" r="11"/><circle cx="295" cy="482" r="11"/><circle cx="304" cy="446" r="11"/><circle cx="319" cy="411" r="11"/><circle cx="340" cy="380" r="11" class="o"/><circle cx="366" cy="352" r="11" class="o"/><circle cx="395" cy="329" r="11"/><circle cx="428" cy="311" r="11"/><circle cx="464" cy="299" r="11"/><circle cx="501" cy="293" r="11" class="o"/><circle cx="539" cy="293" r="11" class="o"/><circle cx="576" cy="299" r="11" class="o"/><circle cx="612" cy="311" r="11"/><circle cx="645" cy="329" r="11"/><circle cx="674" cy="352" r="11"/><circle cx="700" cy="380" r="11" class="o"/><circle cx="721" cy="411" r="11"/><circle cx="736" cy="446" r="11"/><circle cx="745" cy="482" r="11"/><circle cx="748" cy="520" r="11"/><circle cx="254" cy="520" r="11"/><circle cx="256" cy="484" r="11" class="o"/><circle cx="264" cy="448" r="11"/><circle cx="276" cy="414" r="11" class="o"/><circle cx="293" cy="382" r="11"/><circle cx="314" cy="352" r="11" class="o"/><circle cx="338" cy="326" r="11" class="o"/><circle cx="367" cy="303" r="11"/><circle cx="398" cy="284" r="11" class="o"/><circle cx="431" cy="269" r="11"/><circle cx="466" cy="260" r="11" class="o"/><circle cx="502" cy="255" r="11"/><circle cx="538" cy="255" r="11"/><circle cx="574" cy="260" r="11"/><circle cx="609" cy="269" r="11"/><circle cx="642" cy="284" r="11"/><circle cx="673" cy="303" r="11"/><circle cx="702" cy="326" r="11"/><circle cx="726" cy="352" r="11"/><circle cx="747" cy="382" r="11"/><circle cx="764" cy="414" r="11"/><circle cx="776" cy="448" r="11"/><circle cx="784" cy="484" r="11"/><circle cx="786" cy="520" r="11" class="o"/><circle cx="216" cy="520" r="11"/><circle cx="218" cy="483" r="11" class="o"/><circle cx="225" cy="447" r="11"/><circle cx="236" cy="412" r="11"/><circle cx="251" cy="379" r="11"/><circle cx="270" cy="347" r="11"/><circle cx="292" cy="318" r="11"/><circle cx="318" cy="292" r="11"/><circle cx="347" cy="270" r="11"/><circle cx="379" cy="251" r="11"/><circle cx="412" cy="236" r="11"/><circle cx="447" cy="225" r="11"/><circle cx="483" cy="218" r="11" class="o"/><circle cx="520" cy="216" r="11"/><circle cx="557" cy="218" r="11"/><circle cx="593" cy="225" r="11" class="o"/><circle cx="628" cy="236" r="11"/><circle cx="661" cy="251" r="11"/><circle cx="693" cy="270" r="11" class="o"/><circle cx="722" cy="292" r="11"/><circle cx="748" cy="318" r="11"/><circle cx="770" cy="347" r="11" class="o"/><circle cx="789" cy="379" r="11"/><circle cx="804" cy="412" r="11"/><circle cx="815" cy="447" r="11"/><circle cx="822" cy="483" r="11"/><circle cx="824" cy="520" r="11"/><circle cx="178" cy="520" r="11"/><circle cx="180" cy="483" r="11"/><circle cx="186" cy="446" r="11"/><circle cx="196" cy="411" r="11" class="o"/><circle cx="210" cy="376" r="11"/><circle cx="227" cy="344" r="11" class="o"/><circle cx="248" cy="313" r="11"/><circle cx="272" cy="285" r="11" class="o"/><circle cx="299" cy="259" r="11"/><circle cx="328" cy="237" r="11"/><circle cx="360" cy="218" r="11"/><circle cx="393" cy="202" r="11"/><circle cx="429" cy="190" r="11"/><circle cx="465" cy="183" r="11"/><circle cx="501" cy="179" r="11" class="o"/><circle cx="539" cy="179" r="11"/><circle cx="575" cy="183" r="11" class="o"/><circle cx="611" cy="190" r="11"/><circle cx="647" cy="202" r="11" class="o"/><circle cx="680" cy="218" r="11"/><circle cx="712" cy="237" r="11"/><circle cx="741" cy="259" r="11"/><circle cx="768" cy="285" r="11"/><circle cx="792" cy="313" r="11"/><circle cx="813" cy="344" r="11"/><circle cx="830" cy="376" r="11" class="o"/><circle cx="844" cy="411" r="11"/><circle cx="854" cy="446" r="11" class="o"/><circle cx="860" cy="483" r="11"/><circle cx="862" cy="520" r="11" class="o"/><circle cx="140" cy="520" r="11" class="o"/><circle cx="142" cy="484" r="11" class="o"/><circle cx="147" cy="448" r="11" class="o"/><circle cx="155" cy="413" r="11"/><circle cx="167" cy="379" r="11"/><circle cx="182" cy="346" r="11"/><circle cx="200" cy="315" r="11" class="o"/><circle cx="221" cy="285" r="11" class="o"/><circle cx="245" cy="258" r="11"/><circle cx="271" cy="233" r="11"/><circle cx="300" cy="210" r="11"/><circle cx="330" cy="191" r="11"/><circle cx="362" cy="174" r="11"/><circle cx="396" cy="161" r="11"/><circle cx="430" cy="151" r="11"/><circle cx="466" cy="144" r="11"/><circle cx="502" cy="140" r="11"/><circle cx="538" cy="140" r="11"/><circle cx="574" cy="144" r="11"/><circle cx="610" cy="151" r="11"/><circle cx="644" cy="161" r="11" class="o"/><circle cx="678" cy="174" r="11" class="o"/><circle cx="710" cy="191" r="11"/><circle cx="740" cy="210" r="11"/><circle cx="769" cy="233" r="11"/><circle cx="795" cy="258" r="11" class="o"/><circle cx="819" cy="285" r="11" class="o"/><circle cx="840" cy="315" r="11" class="o"/><circle cx="858" cy="346" r="11"/><circle cx="873" cy="379" r="11"/><circle cx="885" cy="413" r="11"/><circle cx="893" cy="448" r="11" class="o"/><circle cx="898" cy="484" r="11"/><circle cx="900" cy="520" r="11"/><circle cx="102" cy="520" r="11" class="o"/><circle cx="104" cy="484" r="11"/><circle cx="108" cy="447" r="11" class="o"/><circle cx="116" cy="412" r="11"/><circle cx="127" cy="377" r="11" class="o"/><circle cx="141" cy="343" r="11"/><circle cx="158" cy="311" r="11"/><circle cx="178" cy="280" r="11"/><circle cx="200" cy="251" r="11"/><circle cx="224" cy="224" r="11"/><circle cx="251" cy="200" r="11"/><circle cx="280" cy="178" r="11"/><circle cx="311" cy="158" r="11"/><circle cx="343" cy="141" r="11"/><circle cx="377" cy="127" r="11"/><circle cx="412" cy="116" r="11"/><circle cx="447" cy="108" r="11"/><circle cx="484" cy="104" r="11" class="o"/><circle cx="520" cy="102" r="11"/><circle cx="556" cy="104" r="11" class="o"/><circle cx="593" cy="108" r="11"/><circle cx="628" cy="116" r="11" class="o"/><circle cx="663" cy="127" r="11" class="o"/><circle cx="697" cy="141" r="11"/><circle cx="729" cy="158" r="11" class="o"/><circle cx="760" cy="178" r="11"/><circle cx="789" cy="200" r="11" class="o"/><circle cx="816" cy="224" r="11"/><circle cx="840" cy="251" r="11"/><circle cx="862" cy="280" r="11"/><circle cx="882" cy="311" r="11"/><circle cx="899" cy="343" r="11"/><circle cx="913" cy="377" r="11"/><circle cx="924" cy="412" r="11"/><circle cx="932" cy="447" r="11"/><circle cx="936" cy="484" r="11"/><circle cx="938" cy="520" r="11"/><circle cx="64" cy="520" r="11"/><circle cx="65" cy="483" r="11"/><circle cx="70" cy="447" r="11"/><circle cx="77" cy="411" r="11"/><circle cx="87" cy="376" r="11" class="o"/><circle cx="100" cy="341" r="11"/><circle cx="116" cy="308" r="11"/><circle cx="135" cy="276" r="11" class="o"/><circle cx="155" cy="246" r="11" class="o"/><circle cx="179" cy="218" r="11"/><circle cx="204" cy="191" r="11" class="o"/><circle cx="232" cy="167" r="11" class="o"/><circle cx="261" cy="145" r="11"/><circle cx="292" cy="125" r="11" class="o"/><circle cx="325" cy="108" r="11" class="o"/><circle cx="358" cy="94" r="11"/><circle cx="393" cy="82" r="11"/><circle cx="429" cy="73" r="11" class="o"/><circle cx="465" cy="67" r="11"/><circle cx="502" cy="64" r="11"/><circle cx="538" cy="64" r="11"/><circle cx="575" cy="67" r="11"/><circle cx="611" cy="73" r="11"/><circle cx="647" cy="82" r="11"/><circle cx="682" cy="94" r="11"/><circle cx="715" cy="108" r="11"/><circle cx="748" cy="125" r="11"/><circle cx="779" cy="145" r="11"/><circle cx="808" cy="167" r="11" class="o"/><circle cx="836" cy="191" r="11"/><circle cx="861" cy="218" r="11"/><circle cx="885" cy="246" r="11" class="o"/><circle cx="905" cy="276" r="11"/><circle cx="924" cy="308" r="11"/><circle cx="940" cy="341" r="11" class="o"/><circle cx="953" cy="376" r="11"/><circle cx="963" cy="411" r="11"/><circle cx="970" cy="447" r="11" class="o"/><circle cx="975" cy="483" r="11"/><circle cx="976" cy="520" r="11"/><circle cx="26" cy="520" r="11"/><circle cx="27" cy="484" r="11" class="o"/><circle cx="31" cy="448" r="11"/><circle cx="38" cy="413" r="11"/><circle cx="47" cy="378" r="11"/><circle cx="59" cy="344" r="11"/><circle cx="73" cy="310" r="11"/><circle cx="89" cy="278" r="11"/><circle cx="108" cy="247" r="11" class="o"/><circle cx="129" cy="218" r="11"/><circle cx="152" cy="190" r="11" class="o"/><circle cx="177" cy="164" r="11"/><circle cx="204" cy="140" r="11" class="o"/><circle cx="233" cy="118" r="11"/><circle cx="263" cy="98" r="11"/><circle cx="294" cy="81" r="11"/><circle cx="327" cy="65" r="11"/><circle cx="360" cy="52" r="11"/><circle cx="395" cy="42" r="11"/><circle cx="430" cy="34" r="11" class="o"/><circle cx="466" cy="29" r="11"/><circle cx="502" cy="26" r="11" class="o"/><circle cx="538" cy="26" r="11"/><circle cx="574" cy="29" r="11" class="o"/><circle cx="610" cy="34" r="11"/><circle cx="645" cy="42" r="11"/><circle cx="680" cy="52" r="11"/><circle cx="713" cy="65" r="11"/><circle cx="746" cy="81" r="11"/><circle cx="777" cy="98" r="11"/><circle cx="807" cy="118" r="11" class="o"/><circle cx="836" cy="140" r="11"/><circle cx="863" cy="164" r="11" class="o"/><circle cx="888" cy="190" r="11"/><circle cx="911" cy="218" r="11" class="o"/><circle cx="932" cy="247" r="11"/><circle cx="951" cy="278" r="11"/><circle cx="967" cy="310" r="11"/><circle cx="981" cy="344" r="11"/><circle cx="993" cy="378" r="11"/><circle cx="1002" cy="413" r="11"/><circle cx="1009" cy="448" r="11" class="o"/><circle cx="1013" cy="484" r="11"/><circle cx="1014" cy="520" r="11" class="o"/></g></svg>
+<div class="hero-grid">
+<div>
+<hgroup>
+<!-- Quarto moves an h1 that comes first in its block, so keep this span -->
+<span hidden></span>
+<h1>松林 哲也 <span lang="en">Tetsuya Matsubayashi</span></h1>
+<p class="tagline">民主主義のなかで、<wbr>誰の声が届き、<wbr>誰の声が届いていないのか。</p>
+</hgroup>
+<p>この問いと、それが人々の暮らしに何をもたらすのかを研究しています。専門は政治行動論、政治代表論、社会医学、自殺対策です。大阪大学大学院国際公共政策研究科（<a href="https://www.osipp.osaka-u.ac.jp/ja/">OSIPP</a>）の教授です。</p>
+<p>2007年にテキサスA&amp;M大学で博士号（政治学）を取得し、2013年までノーステキサス大学で教えました。</p>
+<p class="links"><span>matsubayashi.osipp [at] osaka-u.ac.jp</span> <a href="cv.html">CV（英語）</a> <a href="https://researchmap.jp/tmatsubayashi">researchmap</a> <a href="https://orcid.org/0000-0001-7922-9630">ORCID</a> <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2915333">SSRN</a></p>
+<p class="btns"><a class="cta" href="#research">研究を見る</a> <a class="cta ghost" href="#study">OSIPPで学ぶ</a></p>
+</div>
+<img class="portrait" src="matsubayashi.jpg" alt="松林哲也の写真">
+</div></div></section>
 
-::: {layout="[ [70,30] ]"}
-大阪大学の大学院国際公共政策研究科 (Osaka School of International Public Policy, [OSIPP](http://www.osipp.osaka-u.ac.jp/ja/)) 教授の松林哲也です。政治学と公衆衛生学の研究者です。専門分野は 政治行動論、政治代表論、社会医学、自殺対策です。
+<section class="band" id="research"><div class="inner">
+<h2>新しい研究</h2>
+<div class="cards">
+<a class="card-p" href="research.html#what-divides-citizens-in-a-changing-society"><span class="tag">『選挙研究』掲載予定</span><strong>参政党支持の分析：誰が支持し、どのくらい安定的か</strong><span>参政党の支持者は既成政治への不信が強い一方、参院選後の追跡調査では約3割が支持を離れていました。</span></a>
+<a class="card-p" href="research.html#what-divides-citizens-in-a-changing-society"><span class="tag">ワーキングペーパー</span><strong>運転手不足の解決策は自動運転か、移民の運転手か</strong><span>運転手が足りないとき、人々は機械と移民のどちらを選ぶのか。カナダ、アメリカ、日本で実験を行いました。</span></a>
+<a class="card-p" href="research.html#who-votes-and-who-does-not"><span class="tag"><span lang="en">Electoral Studies</span>、2026年</span><strong>世代交代と日本の投票率</strong><span>1980年以降の投票率低下の約半分は、上の世代が新しい世代に入れ替わったことで説明できます。</span></a>
+</div>
+<div class="head"><h2>5つの問いと、71本の査読論文</h2><a href="research.html">研究業績の一覧（英語）</a></div>
+<p>大規模データ、実験、因果推論を用いて、政策に役立つエビデンスを示すことを目指しています。問いを選ぶと、関連する研究の一覧に移ります。</p>
+<div id="paper-chart"></div>
+<p class="key"><span class="dot"></span> 査読論文 <span class="dot open"></span> 著書、分担執筆、その他の論文。点にカーソルを合わせると題名が出ます。</p>
+</div></section>
 
-![](matsubayashi.jpg){width="1.8in"}
-:::
+<section class="band" id="books"><div class="inner">
+<h2>著書</h2>
+<ul class="rows">
+<li><time>2026</time><span><a href="https://www.chuko.co.jp/shinsho/2026/05/102908.html">『入門 現代政治学：選挙から政治家・政党、メディアまで』</a><small>中公新書</small></span></li>
+<li><time>2025</time><span><a href="https://www.yuhikaku.co.jp/books/detail/9784641151369">『政治行動論：有権者は政治を動かせるのか 新版』</a><small>飯田健・大村華子との共著、有斐閣</small></span></li>
+<li><time>2023</time><span><a href="https://www.yuhikaku.co.jp/books/detail/9784641149472">『何が投票率を高めるのか』</a><small>有斐閣</small></span></li>
+<li><time>2021</time><span><a href="https://www.iwanami.co.jp/book/b593231.html">『政治学と因果推論：比較から見える政治と社会』</a><small>岩波書店</small></span></li>
+<li><time>2013</time><span><a href="https://www.yuhikaku.co.jp/books/detail/9784641173910">『自殺のない社会へ：経済学・政治学からのエビデンスに基づくアプローチ』</a><small>澤田康幸・上田路子との共著、有斐閣</small></span></li>
+</ul>
+</div></section>
 
-## 著書
+<section class="band study" id="study"><div class="inner">
+<h2>OSIPPで学ぶ</h2>
+<div class="study-grid">
+<div>
+<p class="message">問いを立て、<br>データで確かめる。</p>
+</div>
+<div>
+<p>ゼミでは、研究が示すエビデンスを自分で評価する力と、自分でエビデンスを作る力を身につけます。政治学を土台に、経済学や公衆衛生学の知見も取り入れます。</p>
+<p>計量分析や因果推論を用いた政治学・公衆衛生学の研究に関心のある方は、博士前期課程・後期課程への入学をぜひ考えてください。社会の仕組みに関心があり、データを使って社会課題に取り組みたい方を歓迎します。お気軽にメールをください。</p>
+</div></div>
+<div class="tiles">
+<a class="tile" href="https://www.osipp.osaka-u.ac.jp/ja/admissions/masters-program/"><span class="t">博士前期課程（修士）<small>OSIPPの入試情報</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
+<a class="tile" href="https://www.osipp.osaka-u.ac.jp/ja/admissions/doctoral-program/"><span class="t">博士後期課程<small>OSIPPの入試情報</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
+</div>
+</div></section>
 
--   『入門 現代政治学：選挙から政治家・政党、メディアまで』（2026年、中公新書）
--   『政治学と因果推論』（2021年、岩波書店）
-    -   [訂正箇所](http://www.osipp.osaka-u.ac.jp/ja/)
-    -   [追加資料](http://www.osipp.osaka-u.ac.jp/ja/)
+<section class="band" id="students"><div class="inner">
+<h2>学生</h2>
+<!-- To add a student, copy one <li> -->
+<ul class="people">
+<li><div><strong>Tomoharu Takeuchi</strong><span>博士前期課程1年（M1）</span></div><p>政治行動論（<span lang="en">Political Behavior</span>, <span lang="ko">정치행태</span>）<br>現代韓国政治（<span lang="en">Contemporary Korean Politics</span>, <span lang="ko">한국정치</span>）</p></li>
+</ul>
+</div></section>
 
-## News
+<section class="band" id="seminars"><div class="inner">
+<h2>セミナー</h2>
+<div class="sem">
+<div><h3><a href="https://sites.google.com/view/osipp-pss/" lang="en">OSIPP Politics Seminar Series</a></h3>
+<p>政治学・国際関係論の研究報告会です。原則として毎月最終金曜日に豊中キャンパスで開いています。</p></div>
+<div><h3><a href="https://sites.google.com/view/jinsha-tokei-workshop/%E3%83%9B%E3%83%BC%E3%83%A0">阪大人社系統計実践ワークショップ</a></h3>
+<p>大阪大学の人文・社会科学系の教員と大学院生が、統計やデータ分析を使った研究を共有する場です。</p></div>
+</div>
+</div></section>
 
--   2026年5月. 『入門 現代政治学』を刊行しました.
+<section class="band" id="news"><div class="inner">
+<h2>ニュース</h2>
+<ul class="rows">
+<li><time>2026.11</time><span><a href="https://doi.org/10.1007/s10645-026-09482-0" lang="en">Do Shocks Divide or Unite? Evidence from the Netherlands</a><small>論文掲載：<em>De Economist</em></small></span></li>
+<li><time>2026.09</time><span><a href="https://doi.org/10.1017/s1468109926100401" lang="en">Gendered Patterns of Political Knowledge in Japan</a><small>論文掲載：<em>Japanese Journal of Political Science</em></small></span></li>
+<li><time>2026.08</time><span><a href="https://doi.org/10.1007/s42973-026-00273-5" lang="en">Clouding the Mind? Assessing the Suicide Impacts of Solar Radiation Management in the United States</a><small>論文掲載：<em>Japanese Economic Review</em></small></span></li>
+<li><time>2026.06</time><span><a href="https://doi.org/10.1017/s1468109926100280" lang="en">From Olympic Gold to Government Approval?: Limited Evidence of Attribution Error from the 2024 Paris Games</a><small>論文掲載：<em>Japanese Journal of Political Science</em></small></span></li>
+<li><time>2026.05</time><span><a href="https://www.chuko.co.jp/shinsho/2026/05/102908.html">『入門 現代政治学：選挙から政治家・政党、メディアまで』</a><small>新刊：中公新書</small></span></li>
+</ul>
+</div></section>
 
-## OSIPPで修士号・博士号取得に関心をお持ちのかた
-
-計量分析や因果推論を用いる政治学研究、公衆衛生学研究に関心のある方はOSIPPの博士前期課程・博士後期課程への入学をぜひ考えてください。質問があればメールを下さい。
+<script src="paper-chart.js"></script>
+```
