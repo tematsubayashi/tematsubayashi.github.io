@@ -6,7 +6,9 @@ project:
 website:
   title: "Tetsuya Matsubayashi"
   navbar:
-    left:
+    background: "#ffffff"
+    foreground: "#4a5560"
+    right:
       - href: index.qmd
         text: Home
       - research.qmd
