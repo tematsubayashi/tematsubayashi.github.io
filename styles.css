@@ -19,7 +19,8 @@ h1, h2, h3, .quarto-title .title { color: var(--ink); }
 .paper .ptitle { font-size: 1.1rem; font-weight: 700; }
 .paper .meta { color: var(--soft); }
 .badge-paper { background: var(--teal); color: #fff; font-size: .8rem; font-weight: 700; padding: .12rem .55rem; border-radius: 3px; }
-details.papers { margin: .8rem 0 2.2rem; }
+details.papers { margin: .3rem 0; }
+h2 + p { margin-top: 0; }
 details.papers > summary { cursor: pointer; color: var(--teal-dark); font-weight: 700; padding: .35rem 0; }
 details.papers li { margin-bottom: .6rem; }
 .chips { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: 1.2rem 0 2rem; }

@@ -8,11 +8,11 @@ I study whose voices are heard in democracy, whose are not, and what that means 
 
 ```{=html}
 <nav class="chips" aria-label="Research questions">
-<a href="#who-votes-and-who-does-not" style="--c:#00857a"><i>01</i>Who votes<b>12</b></a>
-<a href="#what-divides-citizens-in-a-changing-society" style="--c:#a83a5b"><i>02</i>What divides citizens<b>15</b></a>
-<a href="#how-can-we-measure-public-opinion-better" style="--c:#b25a14"><i>03</i>Survey methods<b>6</b></a>
-<a href="#whose-interests-do-politicians-represent" style="--c:#5b4b9a"><i>04</i>Whom politicians represent<b>12</b></a>
-<a href="#how-can-policy-prevent-suicide-and-protect-health" style="--c:#1f5fa8"><i>05</i>Suicide prevention and health<b>31</b></a>
+<a href="#who-votes-and-who-does-not" style="--c:#00857a"><i>01</i>Who votes?</a>
+<a href="#what-divides-citizens-in-a-changing-society" style="--c:#a83a5b"><i>02</i>What divides citizens?</a>
+<a href="#how-can-we-measure-public-opinion-better" style="--c:#b25a14"><i>03</i>How do we measure opinion?</a>
+<a href="#whose-interests-do-politicians-represent" style="--c:#5b4b9a"><i>04</i>Whom do politicians represent?</a>
+<a href="#how-can-policy-prevent-suicide-and-protect-health" style="--c:#1f5fa8"><i>05</i>What prevents suicide and protects health?</a>
 </nav>
 ```
 
@@ -31,7 +31,7 @@ Why has turnout fallen so far in Japan? Official records from 19 Lower House ele
 :::
 
 <details class="papers">
-<summary>All 12 papers on this question</summary>
+<summary>12 peer-reviewed articles</summary>
 
 - **Tetsuya Matsubayashi** and Sohei Shigemura. 2026. "Generational Replacement and Voter Turnout in Japan." *Electoral Studies* 101: 103086.
 - Asahi Senma and **Tetsuya Matsubayashi**. 2023. "Senkyo no Hindo to Tohyoritsu (The Frequency of Elections and Voter Turnout)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 39(2): 157--170.
@@ -45,6 +45,18 @@ Why has turnout fallen so far in Japan? Official records from 19 Lower House ele
 - **Tetsuya Matsubayashi** and Michiko Ueda. 2014. "Disability and Voting." *Disability and Health Journal* 7: 285--291.
 - **Tetsuya Matsubayashi** and Jun-deh Wu. 2012. "Distributive Politics and Voter Turnout." *Journal of Elections, Public Opinion, and Parties* 22(2): 167--85.
 - Junko Yano, **Tetsuya Matsubayashi**, and Yoshitaka Nishizawa. 2005. "Jichitaikibo to Jyumin no Seijisanka (City Size and Political Participation)." *Sennkyo Gakkai Kiyo (Reviews of Electoral Studies)* 4: 63--78.
+
+</details>
+<details class="papers">
+<summary>Books, chapters, and other papers (7)</summary>
+
+- **Tetsuya Matsubayashi**. 2025. "Dare ga Tohyo Shiteirunoka (Who Votes in Japan?)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 41(2): 45--60.
+- **Tetsuya Matsubayashi**. 2025. "Partisanship and Turnout in the 2024 General Election." *Japan Decides 2024: The Japanese General Election*, eds by Kenneth M. McElwain, Robert J. Pekkanen, Daniel M. Smith. Palgrave Macmillan, 199--216.
+- **Tetsuya Matsubayashi**. 2024. "Tohyoritsu Teika no Gen'in to Sono Shohousen (The Causes of Declining Voter Turnout and Their Remedies)." *Chuo Koron*.
+- **Tetsuya Matsubayashi**. 2023. *Nani ga Tohyoritsu wo Takameruka (What, if anything, can be done to increase voter turnout)*. Tokyo: Yuhikaku.
+- **Tetsuya Matsubayashi**. 2014. "The Implications of Nonvoting in Japan." *The Annuals of Japanese Political Science Association* I: 175--199.
+- **Tetsuya Matsubayashi**. 2009. "Shakaigakuteki Moderu no Hatten (Development of Sociological Model)." *Frontier of Research on Voting Behavior*, eds. by Masahiro Yamada and Takeshi Iida. Tokyo: Ohfu, 15--37.
+- Jan E. Leighley and **Tetsuya Matsubayashi**. 2005. "Voter Mobilization." *Guide to Political Campaigns in America*, eds. by Paul S. Herrnson. Washington D.C.: CQ Press, 300--11.
 
 </details>
 
@@ -87,11 +99,10 @@ When a country is hit by a sudden shock, do its cities and countryside pull apar
 :::
 
 <details class="papers">
-<summary>All 15 papers on this question</summary>
+<summary>14 peer-reviewed articles</summary>
 
 - **Tetsuya Matsubayashi**, Hazumu Ono, Masahiro Zenkyo, and Kohei Nishi. 2026. "Sanseito Shiji no Bunseki: Dare ga Shiji shi, Donokurai Anteiteki ka (Who Supports Sanseito, and How Stable Is That Support?)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 42(2), forthcoming.
 - Yannick van Etten, Jan R. Magnus, and **Tetsuya Matsubayashi**. 2026. "Do Shocks Divide or Unite? Evidence from the Netherlands." *De Economist*.
-- Yannick Dufresne, **Tetsuya Matsubayashi**, and Mathieu Turgeon. 2026. "Automated driving systems versus immigrant drivers as a solution to labor shortage." Working paper.
 - Hanako Ohmura, Masahiro Zenkyo, Masaki Hata, and **Tetsuya Matsubayashi**. 2026. "From Olympic Gold to Government Approval?: Limited Evidence of Attribution Error from the 2024 Paris Games." *Japanese Journal of Political Science*.
 - Tyler Romualdi, Tyler Girard, Mathieu Turgeon, Yannick Dufresne, Takeshi Iida, and **Tetsuya Matsubayashi**. 2025. "The Multidimensional Structure of Risk: How Dread and Controllability Shape Attitudes toward Artificial Intelligence." *Journal of Risk Research* 1--15.
 - Tony E. Carey Jr., Valerie Martinez-Ebers, **Tetsuya Matsubayashi**, and Phillip Paolino. 2016. "Eres Amigo o Enemigo? Contextual Determinants of Latinos' Perceived Competition with African-Americans." *Urban Affairs Review* 52(2): 155--181.
@@ -104,6 +115,13 @@ When a country is hit by a sudden shock, do its cities and countryside pull apar
 - **Tetsuya Matsubayashi** and Michiko Ueda. 2011. "Political Knowledge and the Use of Candidate Race as a Voting Cue." *American Politics Research* 39(2): 380--413.
 - **Tetsuya Matsubayashi**. 2011. "Racial Environment and Political Participation." *American Politics Research* 38(3): 471--501.
 - Jan Leighley and **Tetsuya Matsubayashi**. 2009. "The Implications of Class, Race and Ethnicity for Political Networks." *American Politics Research* 37(5): 824--55.
+
+</details>
+<details class="papers">
+<summary>Books, chapters, and other papers (2)</summary>
+
+- Yannick Dufresne, **Tetsuya Matsubayashi**, and Mathieu Turgeon. 2026. "Automated driving systems versus immigrant drivers as a solution to labor shortage." Working paper.
+- **Tetsuya Matsubayashi** and Masateru Yamatani. 2022. "The Inflow of Immigrants and natives' attitudes towards Immigration in Japan." *Comparative Public Opinion* eds. by Cameron Anderson and Mathieu Turgeon. Routledge, 243--258.
 
 </details>
 
@@ -132,13 +150,18 @@ Do women really know less about politics than men? Much depends on how surveys a
 :::
 
 <details class="papers">
-<summary>All 6 papers on this question</summary>
+<summary>2 peer-reviewed articles</summary>
 
 - **Tetsuya Matsubayashi**, Mizuki Nakagoshi, and Honami Izutsu. 2026. "Gendered Patterns of Political Knowledge in Japan." *Japanese Journal of Political Science*.
+- **Tetsuya Matsubayashi**. 2015. "Yoron Chosa no Kaitouritsu to Touhyoritsu no Suitei Gosa (Survey Response Rates and Estimation Errors in the Rates of Voter Turnout)." *Rebaiasan (Leviathan)* 57: 96--117.
+
+</details>
+<details class="papers">
+<summary>Books, chapters, and other papers (4)</summary>
+
 - Masataka Harada, **Tetsuya Matsubayashi**, and Ikuma Ogura. 2026. "Correcting Nonresponse and Social Desirability Bias in Online Surveys." Work in progress, presented at the Japanese Association of Electoral Studies.
 - **Tetsuya Matsubayashi**. 2016. "Survey Modes and Data Quality." *Electoral Survey Methodology*, eds. by Masaru Kohno and Yoshitaka Nishizawa. New York: Routledge, 13--38.
 - **Tetsuya Matsubayashi**. 2016. "No-opinion Options and Survey Responses." *Electoral Survey Methodology*, eds. by Masaru Kohno and Yoshitaka Nishizawa. New York: Routledge, 39--56.
-- **Tetsuya Matsubayashi**. 2015. "Yoron Chosa no Kaitouritsu to Touhyoritsu no Suitei Gosa (Survey Response Rates and Estimation Errors in the Rates of Voter Turnout)." *Rebaiasan (Leviathan)* 57: 96--117.
 - **Tetsuya Matsubayashi** and Yoshitaka Nishizawa. 2012. "Estimating the Causal Effect of Survey Modes." *G-COE GLOPE II Working Paper Series* No.55.
 
 </details>
@@ -158,7 +181,7 @@ Research on representation usually asks how citizens' views affect which politic
 :::
 
 <details class="papers">
-<summary>All 12 papers on this question</summary>
+<summary>12 peer-reviewed articles</summary>
 
 - Masataka Harada and **Tetsuya Matsubayashi**. 2024. "Intergovernmental Transfers as Magnets for Low-Income People." *Applied Economics Letters* 31(6): 513--517.
 - Yasushi Asako and **Tetsuya Matsubayashi**. 2016. "Business Cycle and the Entry of Third-party Candidates in the US State-level Elections." *Japanese Political Science Review* 3: 43--65.
@@ -172,6 +195,12 @@ Research on representation usually asks how citizens' views affect which politic
 - Kim Quaile Hill and **Tetsuya Matsubayashi**. 2008. "Church Engagement, Religious Values, and Mass-Elite Policy Agenda Agreement in Local Communities." *American Journal of Political Science* 52(3): 570--84.
 - **Tetsuya Matsubayashi**. 2007. "Population Size, Local Autonomy, and Support for the Political System." *Social Science Quarterly* 88(3): 830--49.
 - Kim Quaile Hill and **Tetsuya Matsubayashi**. 2005. "Civic Engagement and Mass-Elite Policy Agenda Agreement in American Communities." *American Political Science Review* 99(2): 215--24.
+
+</details>
+<details class="papers">
+<summary>Books, chapters, and other papers (1)</summary>
+
+- **Tetsuya Matsubayashi**. 2023. "Josei Giin ga Fuereba Seiji ha Kawarunoka (Does politics change if there are more women politicians?)." *Yononaka wo Shiru, Kangaeru, Kaeteiku* eds. by Takashi Iida, Ayako Kondo, Yosuke Sunahara, and Satomi Maruyama. Tokyo: Yuhikaku.
 
 </details>
 
@@ -190,7 +219,7 @@ How does the natural environment affect mental health? Using county-level data f
 :::
 
 <details class="papers">
-<summary>All 31 papers on this question</summary>
+<summary>31 peer-reviewed articles</summary>
 
 **Suicide and its prevention**
 
@@ -230,5 +259,25 @@ How does the natural environment affect mental health? Using county-level data f
 - **Tetsuya Matsubayashi** and Michiko Ueda. 2012. "Government Partisanship and Human Well-being" *Social Indicators Research* 107(1): 127--48.
 
 </details>
+<details class="papers">
+<summary>Books, chapters, and other papers (4)</summary>
 
-See my [CV](cv.qmd) for books and other publications.
+- Miki Kohara, **Tetsuya Matsubayashi**, and Shinya Kajitani. 2024. "Jyugyoin no Kenkojotai to Rodoiyoku: Chushokigyo ni okeru Kenkokeiei no Igi (Employee Health and Work Motivation: The Significance of Health Management in SMEs)." *Nihon Rodo Kenkyu Zasshi (The Japanese Journal of Labour Studies)* (762).
+- **Tetsuya Matsubayashi** and Michiko Ueda. 2021. "COVID-19 ni yoru Keizai Kiki to Jisatsu." *Japanese Bulletin of Social Psychiatry* 30(2): 142--150.
+- Yasuyuki Sawada, Michiko Ueda, and **Tetsuya Matsubayashi**. 2017. *Economic Analysis of Suicide Prevention.* Springer.
+- Yasuyuki Sawada, Michiko Ueda, and **Tetsuya Matsubayashi**. 2013. *Jisatu no nai Shakai he.* Tokyo: Yuhikaku.
+
+</details>
+
+## Textbooks and research methods
+
+I also write for students and general readers, and on how to draw causal conclusions from data.
+
+- **Tetsuya Matsubayashi**. 2026. *Nyumon Gendaiseijigaku (Introduction to Political Science).* Tokyo: Chuo Koron Shinsha.
+- Takeshi Iida, **Tetsuya Matsubayashi**, and Hanako Ohmura. 2025. *Seiji Kodoron (Shinpan) (Political Behavior, New Edition)*. Tokyo: Yuhikaku.
+- **Tetsuya Matsubayashi**. 2024. "Senkyo Kenkyu to Jyukaiki Bunseki (Regression Analysis in Electoral Studies)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 40(1): 47--61.
+- **Tetsuya Matsubayashi**. 2021. *Seijigaku to Ingasuiron (Political Science and Causal Inference)*. Tokyo: Iwanami Shoten.
+- Takeshi Iida, **Tetsuya Matsubayashi**, and Hanako Ohmura. 2015. *Seiji Kodoron (Political Behavior).* Tokyo: Yuhikaku.
+- Takeshi Iida and **Tetsuya Matsubayashi**. 2011. "Senkyo Kenkyu niokeru Inga Suiron no Kenkyu Doukou (A Review on Causal Inferences in Electoral Studies)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 27 (1): 101--119.
+
+See my [CV](cv.qmd) for a full list.
