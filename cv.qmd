@@ -220,7 +220,7 @@ date: today
 
 <li>Tetsuya Matsubayashi. 2025. "Dare ga Tohyo Shiteirunoka (Who Votes in Japan?)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 41(2): 45--60.</li>
 
-<li>Tetsuya Matsubayashi. 2025. "Partisanship and Turnout in the 2024 General Election." *Japan Decides 2024: The Japanese General Election*, eds by Kenneth M. McElwain, Robert J. Pekkanen, Daniel M. Smith. Palgrave Macmillan, 199--218.</li>
+<li>Tetsuya Matsubayashi. 2025. "Partisanship and Turnout in the 2024 General Election." *Japan Decides 2024: The Japanese General Election*, eds by Kenneth M. McElwain, Robert J. Pekkanen, Daniel M. Smith. Palgrave Macmillan, 199--216.</li>
 
 <li>Tetsuya Matsubayashi. 2024. "Senkyo Kenkyu to Jyukaiki Bunseki (Regression Analysis in Electoral Studies)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 40(1): 47--61.</li>
 
