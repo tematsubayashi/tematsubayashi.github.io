@@ -39,39 +39,7 @@ Why has turnout fallen so far in Japan? Official records from 19 Lower House ele
 
 </details>
 
-## 2. Whose interests do politicians represent?
-
-Elections should connect citizens and politicians. I study how electoral rules, political careers, and local communities strengthen or weaken that link.
-
-::: {.paper}
-[Do Politicians Shape Public Opinion?](https://doi.org/10.1017/S0007123412000373){.ptitle}
-
-[**Tetsuya Matsubayashi**. 2013. *British Journal of Political Science*]{.meta}
-
-Research on representation usually asks how citizens' views affect which politicians they support. This paper turns the question around: do elected officials influence what citizens think?
-
-[Read the paper](https://doi.org/10.1017/S0007123412000373)
-:::
-
-<details class="papers">
-<summary>All 12 papers on this question</summary>
-
-- Masataka Harada and **Tetsuya Matsubayashi**. 2024. "Intergovernmental Transfers as Magnets for Low-Income People." *Applied Economics Letters* 31(6): 513--517.
-- Yasushi Asako and **Tetsuya Matsubayashi**. 2016. "Business Cycle and the Entry of Third-party Candidates in the US State-level Elections." *Japanese Political Science Review* 3: 43--65.
-- Yasushi Asako, **Tetsuya Matsubayashi**, and Michiko Ueda. 2016. "Legislative Term Limits and Government Spending: Theory and Evidence from the United States" *The B.E. Journal of Economic Analysis & Policy* 16(3): 1501--1538.
-- Yasushi Asako, Takeshi Iida, **Tetsuya Matsubayashi**, and Michiko Ueda. 2015. "Dynastic Politicians: Theory and Evidence from Japan." *Japanese Journal of Political Science* 16(1), 5--32.
-- **Tetsuya Matsubayashi**, Michiko Ueda, and Takayoshi Uekami. 2014. "District Population Size and Candidates' Vote-Seeking Strategies: Evidence from Japan." *Journal of Public Opinion, Elections, and Parties* 25(2), 159--177.
-- **Tetsuya Matsubayashi**. 2013. "Do Politicians Shape Public Opinion?" *British Journal of Political Science* 43(2): 451--78.
-- **Tetsuya Matsubayashi** and Michiko Ueda. 2012. "Shichoson Gikai ni okeru Josei no Sannyu (Female Candidates and Municipal Elections in Japan)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 28: 94--109.
-- Takeshi Iida and **Tetsuya Matsubayashi**. 2010. "Constitutions and Public Support for Welfare Policies." *Social Science Quarterly* 91(1): 42--62.
-- Takeshi Iida, **Tetsuya Matsubayashi**, and Michiko Ueda. 2010. "Seshu Giin no Jisshou Bunseki (Empirical Analysis of Dynastic Legislators)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 26: 139--53.
-- Kim Quaile Hill and **Tetsuya Matsubayashi**. 2008. "Church Engagement, Religious Values, and Mass-Elite Policy Agenda Agreement in Local Communities." *American Journal of Political Science* 52(3): 570--84.
-- **Tetsuya Matsubayashi**. 2007. "Population Size, Local Autonomy, and Support for the Political System." *Social Science Quarterly* 88(3): 830--49.
-- Kim Quaile Hill and **Tetsuya Matsubayashi**. 2005. "Civic Engagement and Mass-Elite Policy Agenda Agreement in American Communities." *American Political Science Review* 99(2): 215--24.
-
-</details>
-
-## 3. How do citizens view a changing society?
+## 2. How do citizens view a changing society?
 
 New technology and major events can change what people think about politics and society. I study how people form their views, and how well surveys capture them.
 
@@ -108,7 +76,7 @@ Do women really know less about politics than men? Much depends on how surveys a
 
 </details>
 
-## 4. What divides society, and what brings it together?
+## 3. What divides society, and what brings it together?
 
 Democracies are under strain from polarization. I study the lines along which citizens divide, from race, ethnicity, and immigration to populism and the gap between cities and the countryside, and how those divisions shape participation, attitudes, and public policy.
 
@@ -148,6 +116,38 @@ When a country is hit by a sudden shock, do its cities and countryside pull apar
 - **Tetsuya Matsubayashi** and Michiko Ueda. 2011. "Political Knowledge and the Use of Candidate Race as a Voting Cue." *American Politics Research* 39(2): 380--413.
 - **Tetsuya Matsubayashi**. 2011. "Racial Environment and Political Participation." *American Politics Research* 38(3): 471--501.
 - Jan Leighley and **Tetsuya Matsubayashi**. 2009. "The Implications of Class, Race and Ethnicity for Political Networks." *American Politics Research* 37(5): 824--55.
+
+</details>
+
+## 4. Whose interests do politicians represent?
+
+Elections should connect citizens and politicians. I study how electoral rules, political careers, and local communities strengthen or weaken that link.
+
+::: {.paper}
+[Do Politicians Shape Public Opinion?](https://doi.org/10.1017/S0007123412000373){.ptitle}
+
+[**Tetsuya Matsubayashi**. 2013. *British Journal of Political Science*]{.meta}
+
+Research on representation usually asks how citizens' views affect which politicians they support. This paper turns the question around: do elected officials influence what citizens think?
+
+[Read the paper](https://doi.org/10.1017/S0007123412000373)
+:::
+
+<details class="papers">
+<summary>All 12 papers on this question</summary>
+
+- Masataka Harada and **Tetsuya Matsubayashi**. 2024. "Intergovernmental Transfers as Magnets for Low-Income People." *Applied Economics Letters* 31(6): 513--517.
+- Yasushi Asako and **Tetsuya Matsubayashi**. 2016. "Business Cycle and the Entry of Third-party Candidates in the US State-level Elections." *Japanese Political Science Review* 3: 43--65.
+- Yasushi Asako, **Tetsuya Matsubayashi**, and Michiko Ueda. 2016. "Legislative Term Limits and Government Spending: Theory and Evidence from the United States" *The B.E. Journal of Economic Analysis & Policy* 16(3): 1501--1538.
+- Yasushi Asako, Takeshi Iida, **Tetsuya Matsubayashi**, and Michiko Ueda. 2015. "Dynastic Politicians: Theory and Evidence from Japan." *Japanese Journal of Political Science* 16(1), 5--32.
+- **Tetsuya Matsubayashi**, Michiko Ueda, and Takayoshi Uekami. 2014. "District Population Size and Candidates' Vote-Seeking Strategies: Evidence from Japan." *Journal of Public Opinion, Elections, and Parties* 25(2), 159--177.
+- **Tetsuya Matsubayashi**. 2013. "Do Politicians Shape Public Opinion?" *British Journal of Political Science* 43(2): 451--78.
+- **Tetsuya Matsubayashi** and Michiko Ueda. 2012. "Shichoson Gikai ni okeru Josei no Sannyu (Female Candidates and Municipal Elections in Japan)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 28: 94--109.
+- Takeshi Iida and **Tetsuya Matsubayashi**. 2010. "Constitutions and Public Support for Welfare Policies." *Social Science Quarterly* 91(1): 42--62.
+- Takeshi Iida, **Tetsuya Matsubayashi**, and Michiko Ueda. 2010. "Seshu Giin no Jisshou Bunseki (Empirical Analysis of Dynastic Legislators)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 26: 139--53.
+- Kim Quaile Hill and **Tetsuya Matsubayashi**. 2008. "Church Engagement, Religious Values, and Mass-Elite Policy Agenda Agreement in Local Communities." *American Journal of Political Science* 52(3): 570--84.
+- **Tetsuya Matsubayashi**. 2007. "Population Size, Local Autonomy, and Support for the Political System." *Social Science Quarterly* 88(3): 830--49.
+- Kim Quaile Hill and **Tetsuya Matsubayashi**. 2005. "Civic Engagement and Mass-Elite Policy Agenda Agreement in American Communities." *American Political Science Review* 99(2): 215--24.
 
 </details>
 
