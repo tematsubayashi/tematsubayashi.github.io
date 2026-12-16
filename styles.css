@@ -1,1 +1,12 @@
 /* css styles */
+
+/* Research page */
+.research-lead { font-size: 1.15rem; line-height: 1.6; }
+.paper { border-left: 4px solid #158cba; padding: .2rem 0 .2rem 1.1rem; margin: 1.2rem 0; }
+.paper p { margin-bottom: .35rem; }
+.paper .ptitle { font-size: 1.1rem; font-weight: 700; }
+.paper .meta { color: #555; }
+details.papers { margin: .8rem 0 2.2rem; }
+details.papers > summary { cursor: pointer; color: #106a8c; font-weight: 700; padding: .35rem 0; }
+details.papers li { margin-bottom: .6rem; }
+.badge-paper { background: #106a8c; color: #fff; font-size: .78rem; font-weight: 700; padding: .12rem .5rem; border-radius: 3px; }
