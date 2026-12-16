@@ -70,7 +70,7 @@ Japan lowered its voting age from 20 to 18. Does gaining the vote earlier change
 
 </details>
 <details class="papers">
-<summary>Books, chapters, and other papers (9)</summary>
+<summary>Books, chapters, and other papers</summary>
 
 - **Tetsuya Matsubayashi**. 2026. "Does the Changing Accessibility of Early and Election-day Voting Affect Voter Turnout?" Work in progress, presented at the Japanese Association of Electoral Studies.
 - Yuto Kawamoto, Sakura Shirakawa, and **Tetsuya Matsubayashi**. 2026. "Does Earlier Enfranchisement Reshape the Life-Cycle Profile of Youth Turnout? Evidence from Japan." Work in progress, presented at the Japanese Association of Electoral Studies.
@@ -140,7 +140,7 @@ When a country is hit by a sudden shock, do its cities and countryside pull apar
 
 </details>
 <details class="papers">
-<summary>Books, chapters, and other papers (2)</summary>
+<summary>Books, chapters, and other papers</summary>
 
 - Yannick Dufresne, **Tetsuya Matsubayashi**, and Mathieu Turgeon. 2026. "Automated driving systems versus immigrant drivers as a solution to labor shortage." Working paper.
 - **Tetsuya Matsubayashi** and Masateru Yamatani. 2022. "[The Inflow of Immigrants and natives' attitudes towards Immigration in Japan](https://doi.org/10.4324/9781003121992-16)." *Comparative Public Opinion* eds. by Cameron Anderson and Mathieu Turgeon. Routledge, 243--258.
@@ -179,7 +179,7 @@ Do women really know less about politics than men? Much depends on how surveys a
 
 </details>
 <details class="papers">
-<summary>Books, chapters, and other papers (7)</summary>
+<summary>Books, chapters, and other papers</summary>
 
 - Masataka Harada, **Tetsuya Matsubayashi**, and Ikuma Ogura. 2026. "Correcting Nonresponse and Social Desirability Bias in Online Surveys." Work in progress, presented at the Japanese Association of Electoral Studies.
 - **Tetsuya Matsubayashi**. 2024. "Senkyo Kenkyu to Jyukaiki Bunseki (Regression Analysis in Electoral Studies)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 40(1): 47--61.
@@ -223,7 +223,7 @@ Research on representation usually asks how citizens' views affect which politic
 
 </details>
 <details class="papers">
-<summary>Books, chapters, and other papers (1)</summary>
+<summary>Books, chapters, and other papers</summary>
 
 - **Tetsuya Matsubayashi**. 2023. "Josei Giin ga Fuereba Seiji ha Kawarunoka (Does politics change if there are more women politicians?)." *Yononaka wo Shiru, Kangaeru, Kaeteiku* eds. by Takashi Iida, Ayako Kondo, Yosuke Sunahara, and Satomi Maruyama. Tokyo: Yuhikaku.
 
@@ -285,7 +285,7 @@ How does the natural environment affect mental health? Using county-level data f
 
 </details>
 <details class="papers">
-<summary>Books, chapters, and other papers (4)</summary>
+<summary>Books, chapters, and other papers</summary>
 
 - Miki Kohara, **Tetsuya Matsubayashi**, and Shinya Kajitani. 2024. "Jyugyoin no Kenkojotai to Rodoiyoku: Chushokigyo ni okeru Kenkokeiei no Igi (Employee Health and Work Motivation: The Significance of Health Management in SMEs)." *Nihon Rodo Kenkyu Zasshi (The Japanese Journal of Labour Studies)* (762).
 - **Tetsuya Matsubayashi** and Michiko Ueda. 2021. "COVID-19 ni yoru Keizai Kiki to Jisatsu." *Japanese Bulletin of Social Psychiatry* 30(2): 142--150.
