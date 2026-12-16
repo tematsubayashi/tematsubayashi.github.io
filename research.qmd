@@ -43,11 +43,11 @@ Japan has changed where and when people can cast a ballot. Does easier or harder
 ::: {.paper}
 [Work in progress]{.badge-paper}
 
-[選挙権年齢引き下げと若者の投票率 (Lowering the Voting Age and Youth Turnout)]{.ptitle}
+[Does Earlier Enfranchisement Reshape the Life-Cycle Profile of Youth Turnout? Evidence from Japan]{.ptitle}
 
-[川本結人, 白川咲良, and **Tetsuya Matsubayashi**. Presented at the 2026 meeting of the Japanese Association of Electoral Studies]{.meta}
+[Yuto Kawamoto, Sakura Shirakawa, and **Tetsuya Matsubayashi**. Presented at the 2026 meeting of the Japanese Association of Electoral Studies]{.meta}
 
-Does giving younger people the right to vote change how many of them take part?
+Japan lowered its voting age from 20 to 18. Does gaining the vote earlier change how turnout develops through young adulthood?
 :::
 
 <details class="papers">
@@ -73,7 +73,7 @@ Does giving younger people the right to vote change how many of them take part?
 <summary>Books, chapters, and other papers (9)</summary>
 
 - **Tetsuya Matsubayashi**. 2026. "Does the Changing Accessibility of Early and Election-day Voting Affect Voter Turnout?" Work in progress, presented at the Japanese Association of Electoral Studies.
-- 川本結人, 白川咲良, and **Tetsuya Matsubayashi**. 2026. "選挙権年齢引き下げと若者の投票率 (Lowering the Voting Age and Youth Turnout)." Work in progress, presented at the Japanese Association of Electoral Studies.
+- Yuto Kawamoto, Sakura Shirakawa, and **Tetsuya Matsubayashi**. 2026. "Does Earlier Enfranchisement Reshape the Life-Cycle Profile of Youth Turnout? Evidence from Japan." Work in progress, presented at the Japanese Association of Electoral Studies.
 - **Tetsuya Matsubayashi**. 2025. "Dare ga Tohyo Shiteirunoka (Who Votes in Japan?)." *Senkyo Kenkyu (Japanese Journal of Electoral Studies)* 41(2): 45--60.
 - **Tetsuya Matsubayashi**. 2025. "Partisanship and Turnout in the 2024 General Election." *Japan Decides 2024: The Japanese General Election*, eds by Kenneth M. McElwain, Robert J. Pekkanen, Daniel M. Smith. Palgrave Macmillan, 199--216.
 - **Tetsuya Matsubayashi**. 2024. "Tohyoritsu Teika no Gen'in to Sono Shohousen (The Causes of Declining Voter Turnout and Their Remedies)." *Chuo Koron*.
