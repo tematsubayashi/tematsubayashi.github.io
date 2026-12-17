@@ -128,8 +128,8 @@ document.querySelectorAll(".find").forEach(f => {
 </div>
 <div class="books">
 <a class="card-p" href="https://www.yuhikaku.co.jp/books/detail/9784641149472"><strong>何が投票率を高めるのか</strong><span>投票所の近さ、雨の予報、啓発活動、女性議員の増加。投票率を動かすのは何かを、日本の有権者を対象にした研究から解き明かします。</span><span class="tag">日本経済新聞、週刊東洋経済などに書評</span><small>2023年、有斐閣</small></a>
-<a class="card-p" href="https://www.yuhikaku.co.jp/books/detail/9784641151369"><strong>政治行動論 新版</strong><small>有権者は政治を動かせるのか</small><span>有権者は何を知り、どう選び、政治を動かせるのか。豊富な実証研究の例とともに学ぶ入門テキストです。</span><small>2025年、有斐閣。飯田健・大村華子との共著</small></a>
-<a class="card-p" href="https://www.iwanami.co.jp/book/b593231.html"><strong>政治学と因果推論</strong><small>比較から見える政治と社会</small><span>実験、自然実験、差の差法などの手法を、政治学の研究例を使って基礎から説明します。自分で研究を始めたい人に向いています。</span><small>2021年、岩波書店</small></a>
+<a class="card-p" href="https://www.yuhikaku.co.jp/books/detail/9784641151369"><strong>政治行動論 新版</strong><small>有権者は政治を動かせるのか</small><span>有権者は何を知り、どう選び、政治を動かせるのか。豊富な実証研究の例とともに学ぶ入門テキストです。</span><span class="tag">約10年ぶりの新版。最新のデータと研究を反映</span><small>2025年、有斐閣。飯田健・大村華子との共著</small></a>
+<a class="card-p" href="https://www.iwanami.co.jp/book/b593231.html"><strong>政治学と因果推論</strong><small>比較から見える政治と社会</small><span>実験、自然実験、差の差法などの手法を、政治学の研究例を使って基礎から説明します。自分で研究を始めたい人に向いています。</span><span class="tag">毎日新聞に書評</span><small>2021年、岩波書店</small></a>
 <a class="card-p" href="https://www.yuhikaku.co.jp/books/detail/9784641173910"><strong>自殺のない社会へ</strong><small>経済学・政治学からのエビデンスに基づくアプローチ</small><span>自殺を社会の問題として捉え、どのような対策に効果があるのかをデータで検証します。</span><span class="tag">第56回 日経・経済図書文化賞 受賞</span><small>2013年、有斐閣。澤田康幸・上田路子との共著</small></a>
 </div>
 </div></section>
