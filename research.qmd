@@ -50,6 +50,16 @@ Japan has changed where and when people can cast a ballot. Does easier or harder
 Japan lowered its voting age from 20 to 18. Does gaining the vote earlier change how turnout develops through young adulthood?
 :::
 
+::: {.paper}
+[Now or Later?: The Inter-temporal Decision-Making of Electoral Participation](https://doi.org/10.1007/s11109-022-09790-6){.ptitle}
+
+[Shuhei Kitamura and **Tetsuya Matsubayashi**. 2023. *Political Behavior*]{.meta}
+
+Does bad weather on Election Day keep people from voting? In 2017, a powerful typhoon struck during Japan's general election. Using this disruption and a model of voters who can choose between early voting and Election Day, we show that the typhoon shifted the timing of voting but did not lower overall turnout compared with 2014.
+
+[Read the paper](https://doi.org/10.1007/s11109-022-09790-6)
+:::
+
 <details class="papers">
 <summary>Peer-reviewed articles</summary>
 
@@ -120,6 +130,16 @@ When there are too few drivers, do people prefer machines or immigrants? In a vi
 When a country is hit by a sudden shock, do its cities and countryside pull apart or come together? National election results from Dutch municipalities (1998–2023) show that urban-rural polarization has increased, and that the effect of a shock depends on its type.
 
 [Read the paper](https://doi.org/10.1007/s10645-026-09482-0) / [Working paper version](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5532946)
+:::
+
+::: {.paper}
+[Social Protest and Policy Attitudes: The Case of the 2006 Immigrant Rallies](https://doi.org/10.1111/ajps.12159){.ptitle}
+
+[Regina Branton, Valerie Martinez-Ebers, Tony E. Carey Jr., and **Tetsuya Matsubayashi**. 2015. *American Journal of Political Science*]{.meta}
+
+Do protests sway public opinion? The 2006 Latino National Survey was in the field when immigrant rallies spread across the United States, so we could compare people interviewed before and after. Latinos interviewed after the rallies were more supportive of less restrictive immigration policy. The effect depended on generational status and on how intense local protest was.
+
+[Read the paper](https://doi.org/10.1111/ajps.12159)
 :::
 
 <details class="papers">
@@ -200,7 +220,7 @@ Elections should connect citizens and politicians. I study how electoral rules, 
 
 [**Tetsuya Matsubayashi**. 2013. *British Journal of Political Science*]{.meta}
 
-Research on representation usually asks how citizens' views affect which politicians they support. This paper turns the question around: do elected officials influence what citizens think?
+Research on representation usually asks how citizens' views affect which politicians they support. This paper turns the question around: do elected officials influence what citizens think? American survey data from 1956 to 2004 show that representatives shift their constituents' opinions toward their own party's positions, and that the effect is stronger among those who hear from them more often.
 
 [Read the paper](https://doi.org/10.1017/S0007123412000373)
 :::
@@ -241,6 +261,16 @@ Suicide is a social problem as well as an individual one. I evaluate prevention 
 How does the natural environment affect mental health? Using county-level data from the United States, we find that a lack of sunlight raises suicide rates.
 
 [Read the paper](https://doi.org/10.1016/j.jhealeco.2024.102947)
+:::
+
+::: {.paper}
+[The Effectiveness of Platform Screen Doors for the Prevention of Subway Suicides in South Korea](https://doi.org/10.1016/j.jad.2016.01.026){.ptitle}
+
+[Yong Woon Chung, Sung Jin Kang, **Tetsuya Matsubayashi**, Yasuyuki Sawada, and Michiko Ueda. 2016. *Journal of Affective Disorders*]{.meta}
+
+Do barriers on subway platforms save lives? Monthly data for 121 stations in the Seoul metropolitan area (2003–2012) show that installing platform screen doors reduced fatal suicides by 89 percent (95% confidence interval: 57–97). Full-height doors eliminated them, while half-height doors were less effective. The data come from one subway operator, and we did not examine whether people turned to other methods.
+
+[Read the paper](https://doi.org/10.1016/j.jad.2016.01.026)
 :::
 
 <details class="papers">

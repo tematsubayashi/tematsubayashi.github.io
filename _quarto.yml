@@ -3,7 +3,6 @@ project:
   output-dir: docs
   resources:
     - cv.pdf
-    - paper-chart.js
 website:
   title: "Tetsuya Matsubayashi"
   navbar:

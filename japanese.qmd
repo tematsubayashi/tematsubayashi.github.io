@@ -33,14 +33,41 @@ body-classes: home
 <a class="card-p" href="research.html#what-divides-citizens-in-a-changing-society"><span class="tag">『選挙研究』掲載予定</span><strong>参政党支持の分析：誰が支持し、どのくらい安定的か</strong><span>参政党の支持者は既成政治への不信が強い一方、参院選後の追跡調査では約3割が支持を離れていました。</span></a>
 <a class="card-p" href="research.html#what-divides-citizens-in-a-changing-society"><span class="tag">ワーキングペーパー</span><strong>運転手不足の解決策は自動運転か、移民の運転手か</strong><span>運転手が足りないとき、人々は機械と移民のどちらを選ぶのか。カナダ、アメリカ、日本で実験を行いました。</span></a>
 <a class="card-p" href="research.html#who-votes-and-who-does-not"><span class="tag"><span lang="en">Electoral Studies</span>、2026年</span><strong>世代交代と日本の投票率</strong><span>1980年以降の投票率低下の約半分は、上の世代が新しい世代に入れ替わったことで説明できます。</span></a>
-<a class="card-p" href="research.html#what-divides-citizens-in-a-changing-society"><span class="tag"><span lang="en">De Economist</span>、2026年</span><strong>ショックは社会を分断するのか、結束させるのか</strong><span>1998年以降のオランダの選挙結果を分析し、都市と地方の分極化が進んだこと、ショックの影響はその種類によって異なることを示しました。</span></a>
-<a class="card-p" href="research.html#how-can-we-study-politics-better-from-surveys-to-causal-inference"><span class="tag"><span lang="en">Japanese Journal of Political Science</span>、2026年</span><strong>日本における政治知識の男女差</strong><span>政治知識を問う質問の正答率は女性のほうが低いものの、差の大きさは知識の測り方に強く左右されます。</span></a>
-<a class="card-p" href="research.html#how-can-policy-prevent-suicide-and-protect-health"><span class="tag"><span lang="en">Japanese Economic Review</span>、2026年</span><strong>太陽光を弱める気候変動対策と自殺</strong><span>日射を減らして温暖化を抑える案があります。実行した場合、自殺にどう影響するのかをアメリカについて検討しました。</span></a>
 </div>
-<div class="head"><h2>5つの問い</h2><a href="research.html">研究業績の一覧（英語）</a></div>
-<p>大規模データ、実験、因果推論を用いて、政策に役立つエビデンスを示すことを目指しています。問いを選ぶと、関連する研究の一覧に移ります。</p>
-<div id="paper-chart"></div>
-<p class="key"><span class="dot"></span> 査読論文 <span class="dot open"></span> 著書、分担執筆、その他の論文。点にカーソルを合わせると題名が出ます。</p>
+<div class="head"><h2>5つの問いと、わかったこと</h2><a href="research.html">研究業績の一覧（英語）</a></div>
+<p>大規模データ、実験、因果推論を用いて、政策に役立つエビデンスを示すことを目指しています。それぞれの問いから、発見を1つずつ紹介します。</p>
+<div class="finds">
+<div class="find" style="--c:#00857a">
+<p class="q">誰が投票するのか</p>
+<div><h3>投票日に台風が来ても、投票率は下がらなかった。</h3>
+<p>2017年の衆院選は強い台風に見舞われました。それで変わったのは投票の時期で、全体の投票率は前回の2014年から下がりませんでした。</p>
+<p class="go"><a href="https://doi.org/10.1007/s11109-022-09790-6">論文を読む（<span lang="en">Political Behavior</span>、2023年）</a> <a href="research.html#who-votes-and-who-does-not">この問いの研究（英語）</a></p></div>
+</div>
+<div class="find" style="--c:#a83a5b">
+<p class="q">何が市民を分けるのか</p>
+<div><h3>街頭の抗議は、人の考えを変えうる。</h3>
+<p>2006年、アメリカ各地で移民の権利を求める集会が開かれました。その後、ラティーノの人々は移民に寛容な政策をより支持するようになり、近くで集会があった地域ではその傾向が強く見られました。</p>
+<p class="go"><a href="https://doi.org/10.1111/ajps.12159">論文を読む（<span lang="en">American Journal of Political Science</span>、2015年）</a> <a href="research.html#what-divides-citizens-in-a-changing-society">この問いの研究（英語）</a></p></div>
+</div>
+<div class="find" style="--c:#b25a14">
+<p class="q">政治をどう調べればよいか</p>
+<div><h3>聞き方を変えると、政治知識の男女差は縮まる。</h3>
+<p>女性は男性より「わからない」を選びやすい傾向があります。その回答を除いたり、女性に関わる質問を加えたりすると、差は大きく縮まりました。</p>
+<p class="go"><a href="https://doi.org/10.1017/s1468109926100401">論文を読む（<span lang="en">Japanese Journal of Political Science</span>、2026年）</a> <a href="research.html#how-can-we-study-politics-better-from-surveys-to-causal-inference">この問いの研究（英語）</a></p></div>
+</div>
+<div class="find" style="--c:#5b4b9a">
+<p class="q">政治家は誰を代表するのか</p>
+<div><h3>政治家は世論に従うだけでなく、世論を動かしている。</h3>
+<p>アメリカの約50年分の世論調査から、議員が選挙区の有権者の意見を自分の党の立場に近づけていることがわかりました。</p>
+<p class="go"><a href="https://doi.org/10.1017/s0007123412000373">論文を読む（<span lang="en">British Journal of Political Science</span>、2013年）</a> <a href="research.html#whose-interests-do-politicians-represent">この問いの研究（英語）</a></p></div>
+</div>
+<div class="find" style="--c:#1f5fa8">
+<p class="q">何が自殺を防ぎ、健康を守るのか</p>
+<div><h3>ホームドアの設置で、地下鉄での自殺が89％減った。</h3>
+<p>ソウル都市圏の121駅、10年分のデータを分析しました。天井まで覆うドアのほうが、腰高のドアより効果的でした。</p>
+<p class="go"><a href="https://doi.org/10.1016/j.jad.2016.01.026">論文を読む（<span lang="en">Journal of Affective Disorders</span>、2016年）</a> <a href="research.html#how-can-policy-prevent-suicide-and-protect-health">この問いの研究（英語）</a></p></div>
+</div>
+</div>
 </div></section>
 
 <section class="band" id="books"><div class="inner">
@@ -85,5 +112,4 @@ body-classes: home
 </div>
 </div></section>
 
-<script src="paper-chart.js"></script>
 ```
