@@ -65,6 +65,9 @@ body.home #title-block-header { display: none; }
 .find .q { color: var(--c); font-weight: 700; margin: .3rem 0 0; }
 .find h3 { font-size: 1.55rem; font-weight: 700; line-height: 1.3; margin: 0 0 .5rem; }
 .find p { margin: 0 0 .5rem; }
+.find .go button { border: 0; background: none; padding: 0; font: inherit; color: var(--teal-dark); cursor: pointer; }
+.find .go button::before { content: "↻ "; }
+.find .go button:hover { text-decoration: underline; }
 .find .go { display: flex; flex-wrap: wrap; gap: .2rem 1.5rem; margin: 0; }
 .study { background: var(--ink); color: #fff; }
 .study-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 3rem; }
@@ -81,9 +84,18 @@ body.home #title-block-header { display: none; }
 .sem { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
 .band .sem h3 { font-size: 1.25rem; font-weight: 700; margin: 0 0 .5rem; }
 #books { background: var(--pale); }
-.rows { list-style: none; padding: 0; margin: 0; }
-.rows li { display: grid; grid-template-columns: 5.5rem 1fr; border-top: 1px solid var(--line); padding: .7rem 0; }
-.rows small { display: block; font-size: 1rem; color: var(--soft); }
+.hero-book { margin: .6rem 0 0 !important; }
+.hero-book b, .newbook .tag { color: var(--teal-dark); }
+.newbook { display: grid; grid-template-columns: 1fr 1.15fr; gap: 1rem 3rem; background: #fff; border-top: 5px solid var(--teal); border-radius: 0 0 8px 8px; padding: 2rem; margin-bottom: 1rem; }
+.newbook .tag { font-weight: 700; margin: 0 0 .5rem; }
+.newbook h3 { font-size: 2.1rem; font-weight: 700; line-height: 1.3; margin: 0; }
+.newbook h3 a { color: var(--ink) !important; font-weight: 700; text-decoration: none; }
+.newbook small { display: block; font-size: 1.1rem; font-weight: 400; margin-top: .5rem; }
+.newbook .btns { margin-top: 1rem; }
+.books { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.books .card-p { background: #fff; }
+.books strong { font-size: 1.25rem; }
+.books small { font-size: .95rem; color: var(--soft); }
 .people { list-style: none; padding: 0; margin: 0; }
 .band .sub { font-size: 1.4rem; font-weight: 700; margin: 2.2rem 0 .8rem; }
 .people li { display: grid; grid-template-columns: 1fr 1.15fr; gap: .4rem 3rem; border-top: 1px solid #3c6377; padding: 1rem 0; }
@@ -93,7 +105,9 @@ body.home #title-block-header { display: none; }
 :lang(ja) .hero h1 span { font-size: 1.3rem; }
 :lang(ja) .tagline { word-break: keep-all; }
 @media (max-width: 900px) {
-  .people li, .find { grid-template-columns: 1fr; }
+  .people li, .find, .newbook, .books { grid-template-columns: 1fr; }
+  .newbook { padding: 1.3rem; }
+  .newbook h3 { font-size: 1.7rem; }
   .find h3 { font-size: 1.35rem; }
   .cards, .chips, .study-grid, .tiles, .sem { grid-template-columns: 1fr; }
   .study-grid { gap: .6rem; }
