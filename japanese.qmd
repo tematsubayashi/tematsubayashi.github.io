@@ -94,9 +94,6 @@ body-classes: home
 <div class="item" hidden><h3>日照不足は、自殺率を上げる。</h3>
 <p>アメリカの郡ごとの月別データ（1979〜2004年）から明らかになりました。日照が足りないと、憂うつな言葉を含むネット検索も増えていました。</p>
 <p class="go"><a href="https://doi.org/10.1016/j.jhealeco.2024.102947">論文を読む（<span lang="en">Journal of Health Economics</span>、2025年）</a> <a href="research.html#how-can-policy-prevent-suicide-and-protect-health">この問いの研究（英語）</a></p></div>
-<div class="item" hidden><h3>国を挙げた自殺対策で、自殺率は下がりうる。</h3>
-<p>OECD21か国では、国の自殺対策プログラムの導入後に自殺率が下がりました。特に若者と高齢者で効果が見られた一方、働く世代では変化が見られませんでした。</p>
-<p class="go"><a href="https://doi.org/10.1016/j.socscimed.2011.08.022">論文を読む（<span lang="en">Social Science &amp; Medicine</span>、2011年）</a> <a href="research.html#how-can-policy-prevent-suicide-and-protect-health">この問いの研究（英語）</a></p></div>
 </div>
 </div>
 </div>
@@ -153,6 +150,7 @@ document.querySelectorAll(".find").forEach(f => {
 <li><div><strong>高根 晴</strong><a href="https://seitakane.github.io/index.html">ウェブサイト</a></div><p>公衆衛生、特に政治学・公共政策学の観点からの精神保健研究</p></li>
 <li><div><strong>Tomoharu Takeuchi</strong></div><p>政治行動論（<span lang="en">Political Behavior</span>, <span lang="ko">정치행태</span>）<br>現代韓国政治（<span lang="en">Contemporary Korean Politics</span>, <span lang="ko">한국정치</span>）</p></li>
 <li><div><strong>梅村 光紀</strong><a href="https://researchmap.jp/mitsunori-umemura">researchmap</a></div><p>政治行動論（<span lang="en">Political Behavior</span>）、とりわけ候補者参入（<span lang="en">Candidate Entry</span>）</p></li>
+<li><div><strong>左 晅子</strong></div><p>経済的支援、保健医療人材、法律サービスへのアクセスなど、社会的に脆弱な人々を支える政策が自殺や死亡率に与える影響（日本の市町村データを用いた研究）</p></li>
 </ul>
 <div class="tiles">
 <a class="tile" href="https://www.osipp.osaka-u.ac.jp/ja/admissions/masters-program/"><span class="t">博士前期課程（修士）<small>OSIPPの入試情報</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
