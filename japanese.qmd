@@ -151,7 +151,7 @@ document.querySelectorAll(".find").forEach(f => {
 <li><div><strong>井筒 穂奈美</strong><span>博士後期課程</span>&emsp;<a href="https://sites.google.com/view/honami-izutsu/home">ウェブサイト</a></div><p>政治的代表・政治行動におけるジェンダー格差</p></li>
 <li><div><strong>千馬 あさひ</strong><span>博士後期課程</span></div><p>投票に行くことが政治・社会に与える影響<br>選挙日程が有権者の投票参加に及ぼす影響</p></li>
 <li><div><strong>高根 晴</strong><span>博士後期課程</span>&emsp;<a href="https://seitakane.github.io/index.html">ウェブサイト</a></div><p>公衆衛生、特に政治学・公共政策学の観点からの精神保健研究</p></li>
-<li><div><strong>Tomoharu Takeuchi</strong></div><p>政治行動論（<span lang="en">Political Behavior</span>, <span lang="ko">정치행태</span>）<br>現代韓国政治（<span lang="en">Contemporary Korean Politics</span>, <span lang="ko">한국정치</span>）</p></li>
+<li><div><strong>竹内 智春</strong></div><p>政治行動論（<span lang="en">Political Behavior</span>, <span lang="ko">정치행태</span>）<br>現代韓国政治（<span lang="en">Contemporary Korean Politics</span>, <span lang="ko">한국정치</span>）</p></li>
 <li><div><strong>Sena Tanaka</strong><span>博士前期課程</span></div><p>政治代表論（<span lang="en">Political Representation</span>）<br>政治行動論（<span lang="en">Political Behavior</span>）</p></li>
 <li><div><strong>梅村 光紀</strong><span>博士後期課程</span>&emsp;<a href="https://researchmap.jp/mitsunori-umemura">researchmap</a></div><p>政治行動論（<span lang="en">Political Behavior</span>）、とりわけ候補者参入（<span lang="en">Candidate Entry</span>）</p></li>
 <li><div><strong>左 晅子</strong></div><p>経済的支援、保健医療人材、法律サービスへのアクセスなど、社会的に脆弱な人々を支える政策が自殺や死亡率に与える影響（日本の市町村データを用いた研究）</p></li>
