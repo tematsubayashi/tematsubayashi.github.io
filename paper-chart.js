@@ -102,49 +102,39 @@
   const ja = document.documentElement.lang === "ja";
   if (ja) ["誰が投票するのか", "何が市民を分けるのか", "政治をどう調べればよいか", "政治家は誰を代表するのか", "何が自殺を防ぎ、健康を守るのか"].forEach((s, i) => questions[i][0] = s);
   const kinds = { "": "査読論文", book: "著書", chapter: "分担執筆", article: "その他の論文", "working paper": "ワーキングペーパー", "in progress": "進行中" };
-
-  // Each work is one stroke of 正, the tally used to count votes in Japan.
-  const strokes = ["M3 4H21", "M12 4V20.5", "M12 12H19.5", "M6 11V20.5", "M1.5 20.5H22.5"];
-  const first = 2005, span = 5, now = Math.max(...papers.map(p => p[1]));
-  const periods = [];
-  for (let y = first; y <= now; y += span) periods.push([y, Math.min(y + span - 1, now)]);
-  const name = ([a, b]) => a === b ? String(a) : a + "–" + String(b).slice(2);
-  const kind = p => ja ? kinds[p[2]] : p[2] === "article" ? "other article" : p[2];
-  const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
-  const tally = (list, cls) => {
-    let out = "";
-    for (let i = 0; i < list.length; i += 5)
-      out += `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">` + list.slice(i, i + 5).map((p, k) => `<path d="${strokes[k]}"/>`).join("") + "</svg>";
-    return out;
-  };
-
+  
   const box = document.getElementById("paper-chart");
-  let html = `<div class="t-row t-head" aria-hidden="true"><span></span>${periods.map(p => `<span>${name(p)}</span>`).join("")}</div>`;
-  questions.forEach(([label, anchor, color], q) => {
-    html += `<div class="t-row" style="--c:${color}"><a class="t-q" href="research.html#${anchor}">${label}</a>`;
-    periods.forEach((p, i) => {
-      const list = papers.filter(w => w[0] === q + 1 && w[1] >= p[0] && w[1] <= p[1]);
-      if (!list.length) { html += "<span></span>"; return; }
-      const say = ja ? `${label}、${name(p)}年、${list.length}件の題名を見る` : `${label} ${name(p)}: show ${list.length} title${list.length > 1 ? "s" : ""}`;
-      html += `<button type="button" aria-expanded="false" aria-label="${say}" data-q="${q}" data-i="${i}">${tally(list.filter(w => !w[2]), "bold")}${tally(list.filter(w => w[2]), "thin")}</button>`;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(n, a, p) { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
+  let last = 0;
+  function draw() {
+    const W = box.clientWidth; if (!W || W === last) return; last = W;
+    const small = W < 700, left = small ? 12 : 335, right = 14;
+    const years = papers.map(p => p[1]), y0 = Math.min(...years), y1 = Math.max(...years);
+    const step = (W - left - right) / (y1 - y0 + 1), r = Math.max(3, Math.min(6.5, step * 0.3)), gap = r * 2 + 2;
+    const x = y => left + (y - y0 + 0.5) * step;
+    const rows = questions.map((q, i) => {
+      const c = {}; papers.filter(p => p[0] === i + 1).forEach(p => (c[p[1]] = c[p[1]] || []).push(p));
+      return { q, c, h: Math.max(...Object.values(c).map(v => v.length)) * gap + (small ? 40 : 22) };
     });
-    html += "</div>";
-  });
-  box.innerHTML = html;
-
-  // Choosing a tally opens the titles under its row
-  box.addEventListener("click", e => {
-    const b = e.target.closest("button"); if (!b) return;
-    const open = b.getAttribute("aria-expanded") === "true";
-    box.querySelectorAll("button").forEach(x => x.setAttribute("aria-expanded", "false"));
-    const old = box.querySelector(".t-list"); if (old) old.remove();
-    if (open) return;
-    b.setAttribute("aria-expanded", "true");
-    const q = +b.dataset.q, p = periods[b.dataset.i];
-    const list = papers.filter(w => w[0] === q + 1 && w[1] >= p[0] && w[1] <= p[1]).sort((m, n) => n[1] - m[1]);
-    const d = document.createElement("div");
-    d.className = "t-list"; d.style.setProperty("--c", questions[q][2]);
-    d.innerHTML = "<ul>" + list.map(w => `<li><span>${w[1]}</span><span>${esc(w[3])}${w[2] ? ` <small>${kind(w)}</small>` : ""}</span></li>`).join("") + "</ul>";
-    b.closest(".t-row").after(d);
-  });
+    const H = rows.reduce((s, v) => s + v.h, 0) + 28;
+    const svg = el("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "group", "aria-label": ja ? "問いと年ごとの研究業績" : "Papers by question and year" });
+    let top = 0;
+    rows.forEach(v => {
+      const base = top + v.h - 8, url = "research.html#" + v.q[1];
+      el("line", { x1: small ? 0 : left, x2: W, y1: base + 4, y2: base + 4, stroke: "#d5dbe1" }, svg);
+      const a = el("a", { href: url }, svg);
+      el("text", { x: 0, y: small ? top + 22 : base - 4, fill: v.q[2], "font-weight": 700, "font-size": 16 }, a).textContent = v.q[0];
+      for (const y in v.c) v.c[y].forEach((p, k) => {
+        const l = el("a", { href: url, tabindex: -1 }, svg);
+        const c = el("circle", { cx: x(+y), cy: base - r - k * gap, r: r - 0.75, fill: p[2] ? "#fff" : v.q[2], stroke: v.q[2], "stroke-width": 1.5 }, l);
+        el("title", {}, c).textContent = p[3] + " (" + (ja ? kinds[p[2]] + ", " : p[2] ? (p[2] === "article" ? "other article" : p[2]) + ", " : "peer-reviewed, ") + y + ")";
+      });
+      top += v.h;
+    });
+    for (let y = y0; y <= y1; y++) if ((y - y0) % 5 === 0) el("text", { x: x(y), y: H - 6, "text-anchor": "middle", "font-size": 13, fill: "#5a6570" }, svg).textContent = y;
+    box.replaceChildren(svg);
+  }
+  // Draw after Quarto's own link script has run
+  window.addEventListener("load", draw); window.addEventListener("resize", draw);
 })();

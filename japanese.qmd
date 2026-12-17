@@ -39,8 +39,8 @@ body-classes: home
 </div>
 <div class="head"><h2>5つの問い</h2><a href="research.html">研究業績の一覧（英語）</a></div>
 <p>大規模データ、実験、因果推論を用いて、政策に役立つエビデンスを示すことを目指しています。問いを選ぶと、関連する研究の一覧に移ります。</p>
-<p class="key">開票と同じ「正」の字で、1本を1画として数えました。「正」を選ぶと題名が出ます。<br><svg class="bold" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4H21"/><path d="M12 4V20.5"/><path d="M12 12H19.5"/><path d="M6 11V20.5"/><path d="M1.5 20.5H22.5"/></svg> 査読論文&emsp;<svg class="thin" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4H21"/><path d="M12 4V20.5"/><path d="M12 12H19.5"/><path d="M6 11V20.5"/><path d="M1.5 20.5H22.5"/></svg> 著書、分担執筆、その他の論文</p>
 <div id="paper-chart"></div>
+<p class="key"><span class="dot"></span> 査読論文 <span class="dot open"></span> 著書、分担執筆、その他の論文。点にカーソルを合わせると題名が出ます。</p>
 </div></section>
 
 <section class="band" id="books"><div class="inner">
