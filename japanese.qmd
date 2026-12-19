@@ -149,7 +149,8 @@ document.querySelectorAll(".find").forEach(f => {
 <!-- To add a student, copy one <li> -->
 <ul class="people">
 <li><div><strong>井筒 穂奈美</strong><span>博士後期課程</span>&emsp;<a href="https://sites.google.com/view/honami-izutsu/home">ウェブサイト</a></div><p>政治的代表・政治行動におけるジェンダー格差</p></li>
-<li><div><strong>菊川 創平</strong></div><p>アジアにおける外交政策への国民の選好、特に宗教・宗派による違い</p></li>
+<li><div><strong>川本 結人</strong><span>博士前期課程</span></div><p>政治行動論</p></li>
+<li><div><strong>菊川 創平</strong><span>博士前期課程</span></div><p>アジアにおける外交政策への国民の選好、特に宗教・宗派による違い</p></li>
 <li><div><strong>千馬 あさひ</strong><span>博士後期課程</span></div><p>投票に行くことが政治・社会に与える影響<br>選挙日程が有権者の投票参加に及ぼす影響</p></li>
 <li><div><strong>高根 晴</strong><span>博士後期課程</span>&emsp;<a href="https://seitakane.github.io/index.html">ウェブサイト</a></div><p>公衆衛生、特に政治学・公共政策学の観点からの精神保健研究</p></li>
 <li><div><strong>竹内 友春</strong><span>博士前期課程</span></div><p>政治行動論<br>現代韓国政治</p></li>
