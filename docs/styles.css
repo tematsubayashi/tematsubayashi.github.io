@@ -98,6 +98,8 @@ main .study .read a:not(.cta):not(.tile):not(.card-p) { color: #a9dfd6; }
 .books .card-p { background: #fff; }
 .books strong { font-size: 1.25rem; }
 .books small { font-size: .95rem; color: var(--soft); }
+.band .grp { font-size: 1rem; font-weight: 700; color: #a9dfd6; margin: 1.4rem 0 .5rem; }
+.people + .grp { margin-top: 2rem; }
 .people { list-style: none; padding: 0; margin: 0; }
 .band .sub { font-size: 1.4rem; font-weight: 700; margin: 2.2rem 0 .8rem; }
 .people li { display: grid; grid-template-columns: 1fr 1.15fr; gap: .4rem 3rem; border-top: 1px solid #3c6377; padding: 1rem 0; }
