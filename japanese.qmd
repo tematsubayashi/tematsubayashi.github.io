@@ -147,6 +147,8 @@ document.querySelectorAll(".find").forEach(f => {
 </div></div>
 <h3 class="sub" id="students">学生</h3>
 <!-- To add a student, copy one <li> -->
+<details class="stu">
+<summary>学生一覧を見る</summary>
 <h4 class="grp">博士後期課程</h4>
 <ul class="people">
 <li><div><strong>井筒 穂奈美</strong><a href="https://sites.google.com/view/honami-izutsu/home">ウェブサイト</a></div><p>政治的代表・政治行動におけるジェンダー格差</p></li>
@@ -163,6 +165,7 @@ document.querySelectorAll(".find").forEach(f => {
 <li><div><strong>竹内 友春</strong></div><p>政治行動論<br>現代韓国政治</p></li>
 <li><div><strong>田中 汐渚</strong></div><p>政治代表論<br>政治行動論</p></li>
 </ul>
+</details>
 <div class="tiles">
 <a class="tile" href="https://www.osipp.osaka-u.ac.jp/ja/admissions/masters-program/"><span class="t">博士前期課程（修士）<small>OSIPPの入試情報</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>
 <a class="tile" href="https://www.osipp.osaka-u.ac.jp/ja/admissions/doctoral-program/"><span class="t">博士後期課程<small>OSIPPの入試情報</small></span><span class="arw" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></a>

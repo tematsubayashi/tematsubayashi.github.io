@@ -98,6 +98,12 @@ main .study .read a:not(.cta):not(.tile):not(.card-p) { color: #a9dfd6; }
 .books .card-p { background: #fff; }
 .books strong { font-size: 1.25rem; }
 .books small { font-size: .95rem; color: var(--soft); }
+.stu summary { display: inline-block; cursor: pointer; border: 1px solid #a9dfd6; color: #a9dfd6; border-radius: 4px; padding: .45rem 1.1rem; list-style: none; }
+.stu summary::-webkit-details-marker { display: none; }
+.stu summary::before { content: "+ "; }
+.stu[open] summary::before { content: "− "; }
+.stu summary:hover { background: #0b4a66; }
+.stu[open] summary { margin-bottom: .4rem; }
 .band .grp { font-size: 1rem; font-weight: 700; color: #a9dfd6; margin: 1.4rem 0 .5rem; }
 .people + .grp { margin-top: 2rem; }
 .people { list-style: none; padding: 0; margin: 0; }
