@@ -130,6 +130,7 @@ document.querySelectorAll(".find").forEach(f => {
 <!-- To add a student, copy one <li> -->
 <ul class="people">
 <li><div><strong>Honami Izutsu</strong><span>Doctoral student</span>&emsp;<a href="https://sites.google.com/view/honami-izutsu/home">Website</a></div><p>Gender gaps in political representation and political behavior</p></li>
+<li><div><strong>Sohei Kikukawa</strong></div><p>Public preferences on foreign policy in Asia, especially differences across religions and denominations</p></li>
 <li><div><strong>Asahi Senma</strong><span>Doctoral student</span></div><p>How voting affects politics and society<br>How election schedules affect voter turnout</p></li>
 <li><div><strong>Sei Takane</strong><span>Doctoral student</span>&emsp;<a href="https://seitakane.github.io/en.html">Website</a></div><p>Public health, with a particular focus on mental health from the perspectives of political science and public policy</p></li>
 <li><div><strong>Tomoharu Takeuchi</strong><span>Master's student</span></div><p>Political behavior (<span lang="ko">정치행태</span>)<br>Contemporary Korean politics (<span lang="ko">한국정치</span>)</p></li>
